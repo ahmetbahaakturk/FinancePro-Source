@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_connect_title">اتصال الذكاء الاصطناعي</string>
+    <string name="ai_connect_active">الاتصال النشط: %1$s · %2$s</string>
+    <string name="ai_connect_provider">مزوّد الخدمة</string>
+    <string name="ai_connect_models">النماذج المقترحة</string>
+    <string name="ai_connect_key">مفتاح API</string>
+    <string name="ai_connect_reuse">اترك الحقل فارغًا لاستخدام المفتاح الحالي لهذا المزوّد.</string>
+    <string name="ai_connect_info">يستخدم الاختبار دفعة تجريبية. عند نجاحه يحفظ خادمك المفتاح مشفّرًا ويرسل إشعارات الدفع إلى المزوّد المحدد.</string>
+    <string name="ai_connect_test">اختبار واستخدام</string>
+    <string name="ai_connect_testing">جارٍ اختبار الاتصال…</string>
+    <string name="ai_connect_success">تم الاتصال بنجاح!</string>
+    <string name="ai_connect_access">تحقق من مفتاح API وإمكانية الوصول إلى النموذج.</string>
+    <string name="ai_connect_limit">تحقق من الرصيد أو حد الطلبات لدى المزوّد.</string>
+    <string name="ai_connect_format">لم يُرجع النموذج نتيجة دفع صالحة.</string>
+    <string name="ai_connect_unavailable">تعذر الاتصال. حاول مجددًا.</string>
+    <string name="ai_connect_session">سجّل الدخول مجددًا لإعداد الاتصال.</string>
+    <string name="ai_connect_conflict">تغير الاتصال النشط. حدّث الإعدادات قبل الاختبار.</string>
+    <string name="ai_connect_retry">تحديث</string>
+    <string name="ai_saved_title">اتصالاتي</string>
+    <string name="ai_saved_in_use">قيد الاستخدام</string>
+    <string name="ai_change_model">تغيير النموذج</string>
+    <string name="ai_change_provider">تغيير المزوّد</string>
+    <string name="ai_price_100">≈ %1$s لكل ١٠٠ طلب</string>
+    <string name="ai_price_basis">تقدير بالدولار الأمريكي لكل ١٠٠ طلب بمتوسط ١٦٠٠ رمز إدخال و٢٦٠ رمز إخراج لكل طلب، قبل احتساب الرصيد.</string>
+    <string name="ai_price_unknown">السعر غير متاح</string>
+</resources>

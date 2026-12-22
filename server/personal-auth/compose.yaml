@@ -1,0 +1,55 @@
+name: financepro-personal-auth
+
+services:
+  auth:
+    image: supabase/gotrue:v2.196.0
+    restart: unless-stopped
+    environment:
+      GOTRUE_API_HOST: 0.0.0.0
+      GOTRUE_API_PORT: "9999"
+      API_EXTERNAL_URL: "${FINANCEPRO_AUTH_PUBLIC_URL:?Set the HTTPS Auth base URL}"
+      GOTRUE_SITE_URL: "com.financepro.budget.personal://auth/callback"
+      GOTRUE_URI_ALLOW_LIST: "com.financepro.budget.personal://auth/callback"
+      GOTRUE_DB_DRIVER: postgres
+      GOTRUE_DB_DATABASE_URL: "${FINANCEPRO_AUTH_DATABASE_URL:?Set the private Auth database URL}"
+      GOTRUE_DB_NAMESPACE: auth
+      GOTRUE_DB_MAX_POOL_SIZE: "4"
+      GOTRUE_JWT_SECRET: "${FINANCEPRO_AUTH_JWT_SECRET:?Generate a dedicated Auth signing secret}"
+      GOTRUE_JWT_ISSUER: "${FINANCEPRO_AUTH_PUBLIC_URL:?Set the HTTPS Auth issuer}"
+      GOTRUE_JWT_AUD: authenticated
+      GOTRUE_JWT_DEFAULT_GROUP_NAME: authenticated
+      GOTRUE_JWT_EXP: "900"
+      GOTRUE_DISABLE_SIGNUP: "false"
+      GOTRUE_EXTERNAL_EMAIL_ENABLED: "false"
+      GOTRUE_EXTERNAL_PHONE_ENABLED: "false"
+      GOTRUE_EXTERNAL_ANONYMOUS_USERS_ENABLED: "false"
+      GOTRUE_CUSTOM_OAUTH_ENABLED: "false"
+      GOTRUE_SECURITY_MANUAL_LINKING_ENABLED: "false"
+      GOTRUE_EXTERNAL_GOOGLE_ENABLED: "true"
+      GOTRUE_EXTERNAL_GOOGLE_CLIENT_ID: "${FINANCEPRO_GOOGLE_CLIENT_ID:?Set the Google Web OAuth client ID}"
+      GOTRUE_EXTERNAL_GOOGLE_SECRET: "${FINANCEPRO_GOOGLE_CLIENT_SECRET:?Set the Google Web OAuth client secret}"
+      GOTRUE_EXTERNAL_GOOGLE_REDIRECT_URI: "${FINANCEPRO_AUTH_PUBLIC_URL:?Set the HTTPS Auth base URL}/callback"
+      GOTRUE_HOOK_BEFORE_USER_CREATED_ENABLED: "true"
+      GOTRUE_HOOK_BEFORE_USER_CREATED_URI: "pg-functions://postgres/auth_guard/before_user_created"
+      GOTRUE_HOOK_CUSTOM_ACCESS_TOKEN_ENABLED: "true"
+      GOTRUE_HOOK_CUSTOM_ACCESS_TOKEN_URI: "pg-functions://postgres/auth_guard/custom_access_token"
+      LOG_LEVEL: warn
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:9999/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    networks:
+      database:
+      gateway:
+        aliases: [financepro-auth]
+        gw_priority: 1
+
+networks:
+  database:
+    name: financepro-personal-db
+    external: true
+  gateway:
+    name: edge-public
+    external: true

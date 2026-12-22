@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sample_payment_title">اختبار الدفع</string>
+    <string name="sample_payment_intro">جرّب شراء قهوة تجريبيًا يرد في رسالة نصية وإشعار مصرفي. يستخدم هذا الاختبار سجلًا مستقلًا وبيانات تجريبية.</string>
+    <string name="sample_payment_working">جارٍ التحقق من الدفعة التجريبية…</string>
+    <string name="sample_payment_complete">حُفظت مرة واحدة. تلقّى الخادم تأكيد الحفظ.</string>
+    <string name="sample_payment_pending">التسليم معلّق. أعد المحاولة للمتابعة.</string>
+    <string name="sample_payment_verify">التحقق من التسليم مجددًا</string>
+    <string name="sample_payment_run">بدء اختبار الدفع</string>
+    <string name="sample_payment_manual">إدخال هذا المصروف التجريبي يدويًا</string>
+    <string name="sample_payment_manual_origin">أُدخل يدويًا</string>
+    <string name="sample_payment_sources">المصادر · رسالة نصية وإشعار مصرفي</string>
+    <string name="sample_payment_signin">سجّل الدخول مجددًا بحساب Google المصرّح له.</string>
+    <string name="sample_payment_conflict">يتعارض التثبيت أو التسليم مع سجل موجود. تحقّق من الجهاز المسجّل.</string>
+    <string name="sample_payment_unavailable">خدمة الدفع غير متاحة أو أرسلت نتيجة غير متوقعة. أعد المحاولة.</string>
+    <string name="sample_model_waiting">لم يُختبر GPT-6 Luna بعد باستخدام رسائل مصرفية تجريبية.</string>
+    <string name="sample_model_score">GPT-6 Luna · اجتاز %1$d من أصل %2$d سيناريو للرسائل المصرفية.</string>
+    <string name="sample_model_unavailable">نتيجة اختبار النموذج غير متاحة حاليًا.</string>
+</resources>

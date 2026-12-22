@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Privat · Finansım Pro</string>
+    <string name="personal_auth_google">Mit Google anmelden</string>
+    <string name="personal_auth_instruction">Verwende das Google-Konto, das für dieses Budget freigegeben ist.</string>
+    <string name="personal_auth_checking">Deine Sitzung wird geprüft…</string>
+    <string name="personal_auth_denied">Dieses Google-Konto ist nicht zugelassen oder die Anmeldung ist abgelaufen.</string>
+    <string name="personal_auth_unavailable">Der Anmeldedienst ist nicht erreichbar.</string>
+    <string name="personal_auth_unconfigured">Der Anmeldedienst ist noch nicht eingerichtet.</string>
+    <string name="personal_auth_retry">Erneut versuchen</string>
+    <string name="personal_auth_sign_out">Abmelden</string>
+</resources>

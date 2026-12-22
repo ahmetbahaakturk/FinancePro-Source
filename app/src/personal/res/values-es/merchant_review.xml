@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="merchant_review_title">Posibles nombres</string>
+    <string name="merchant_review_pending">Nombres por asignar · %1$d</string>
+    <string name="merchant_review_rows">%1$s · Operaciones: %2$d</string>
+    <string name="merchant_review_empty">Todos los nombres están asignados. Los nuevos aparecerán aquí.</string>
+    <string name="merchant_review_match">Asignar nombre</string>
+    <string name="merchant_review_scope">Operaciones existentes: %1$d. Este nombre y esta categoría también se aplicarán a futuras coincidencias.</string>
+    <string name="merchant_review_category">Categoría · %1$s</string>
+    <string name="merchant_review_apply">Aplicar asignación</string>
+</resources>

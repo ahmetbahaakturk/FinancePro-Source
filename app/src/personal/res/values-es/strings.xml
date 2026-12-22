@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Personal · Finansım Pro</string>
+    <string name="personal_auth_google">Iniciar sesión con Google</string>
+    <string name="personal_auth_instruction">Usa la cuenta de Google autorizada para este presupuesto.</string>
+    <string name="personal_auth_checking">Comprobando tu sesión…</string>
+    <string name="personal_auth_denied">Esta cuenta de Google no tiene acceso o el inicio de sesión ha caducado.</string>
+    <string name="personal_auth_unavailable">No se pudo conectar con el servicio de inicio de sesión.</string>
+    <string name="personal_auth_unconfigured">El servicio de inicio de sesión no está configurado.</string>
+    <string name="personal_auth_retry">Volver a intentar</string>
+    <string name="personal_auth_sign_out">Cerrar sesión</string>
+</resources>

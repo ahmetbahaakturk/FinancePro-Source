@@ -1,0 +1,6 @@
+*.env
+.env
+.env.local
+/payments
+/payments.exe
+/model-reports/

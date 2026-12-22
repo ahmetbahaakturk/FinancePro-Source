@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="live_capture_title">Otomatik işlem takibi</string>
+    <string name="live_capture_consent">Yeni SMS’leri (tutar içermese de) ve seçtiğin bankaların bildirimlerini VPS’in üzerinden seçtiğin yapay zekâ sağlayıcısı işler. Tanınan güvenlik mesajları atlanır, hesap numaraları maskelenir.</string>
+    <string name="live_capture_sms">Yeni SMS’lerden ödemeleri işle</string>
+    <string name="live_capture_push">Seçili banka bildirimlerinden ödemeleri işle</string>
+    <string name="live_capture_permission">SMS izin ayarlarını aç</string>
+    <string name="live_capture_waiting">Ödeme bilgisi işlenmeyi bekliyor.</string>
+    <string name="live_capture_processed">Son işleme zamanı %1$s</string>
+    <string name="live_capture_retry">Bağlantı bekleniyor. Otomatik olarak yeniden denenecek.</string>
+    <string name="queue_phone_only">Telefonda %1$d bekliyor · Sunucu kontrol ediliyor</string>
+    <string name="queue_last_counts">Telefonda %1$d bekliyor · Sunucuda son kontrolde %2$d</string>
+</resources>

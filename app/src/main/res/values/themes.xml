@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FinancePro" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#234BD0</item>
+        <item name="android:windowBackground">#F1F4F9</item>
+    </style>
+    <style name="Theme.FinancePro.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#A1C4FF</item>
+        <item name="android:windowBackground">#1C222C</item>
+    </style>
+</resources>

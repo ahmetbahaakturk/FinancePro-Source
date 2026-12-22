@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Personal · Finansım Pro</string>
+    <string name="personal_auth_google">Sign in with Google</string>
+    <string name="personal_auth_instruction">Use the Google account allowed for this budget.</string>
+    <string name="personal_auth_checking">Checking your session…</string>
+    <string name="personal_auth_denied">This Google account is not allowed, or the sign-in expired.</string>
+    <string name="personal_auth_unavailable">Could not connect to the sign-in service.</string>
+    <string name="personal_auth_unconfigured">The sign-in service is not configured.</string>
+    <string name="personal_auth_retry">Try again</string>
+    <string name="personal_auth_sign_out">Sign out</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="merchant_review_title">Possíveis nomes</string>
+    <string name="merchant_review_pending">Nomes para associar · %1$d</string>
+    <string name="merchant_review_rows">%1$s · Transações: %2$d</string>
+    <string name="merchant_review_empty">Todos os nomes foram associados. Novos nomes aparecerão aqui.</string>
+    <string name="merchant_review_match">Associar nome</string>
+    <string name="merchant_review_scope">Transações existentes: %1$d. Este nome e esta categoria também serão usados nas próximas correspondências.</string>
+    <string name="merchant_review_category">Categoria · %1$s</string>
+    <string name="merchant_review_apply">Aplicar associação</string>
+</resources>

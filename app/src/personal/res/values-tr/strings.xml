@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kişisel · Finansım Pro</string>
+    <string name="personal_auth_google">Google ile giriş yap</string>
+    <string name="personal_auth_instruction">Bu bütçe için izin verilen Google hesabını kullan.</string>
+    <string name="personal_auth_checking">Oturum kontrol ediliyor…</string>
+    <string name="personal_auth_denied">Bu Google hesabına izin verilmiyor veya girişin süresi doldu.</string>
+    <string name="personal_auth_unavailable">Giriş servisine bağlanılamadı.</string>
+    <string name="personal_auth_unconfigured">Giriş servisi henüz yapılandırılmadı.</string>
+    <string name="personal_auth_retry">Tekrar dene</string>
+    <string name="personal_auth_sign_out">Çıkış yap</string>
+</resources>

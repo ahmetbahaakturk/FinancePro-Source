@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_permissions_title">Izin SMS dan notifikasi</string>
+    <string name="capture_permissions_sms">SMS</string>
+    <string name="capture_permissions_push">Notifikasi bank</string>
+    <string name="capture_permissions_allowed">Akses Android diizinkan</string>
+    <string name="capture_permissions_missing">Akses Android nonaktif</string>
+    <string name="capture_permissions_sms_retry">Akses SMS nonaktif. Aktifkan sakelar lagi untuk membuka setelan Android.</string>
+    <string name="capture_permissions_sms_help">Di setelan aplikasi Android, buka Izin dan izinkan SMS.</string>
+    <string name="capture_permissions_banks">Pilih aplikasi bank · %1$d dipilih</string>
+</resources>

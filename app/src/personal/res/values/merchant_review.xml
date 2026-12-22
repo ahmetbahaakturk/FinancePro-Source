@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="merchant_review_title">Possible names</string>
+    <string name="merchant_review_pending">Names to match · %1$d</string>
+    <string name="merchant_review_rows">%1$s · Transactions: %2$d</string>
+    <string name="merchant_review_empty">All names matched. New names will appear here.</string>
+    <string name="merchant_review_match">Match name</string>
+    <string name="merchant_review_scope">Existing transactions: %1$d. This name and category will also apply to future matches.</string>
+    <string name="merchant_review_category">Category · %1$s</string>
+    <string name="merchant_review_apply">Apply match</string>
+</resources>

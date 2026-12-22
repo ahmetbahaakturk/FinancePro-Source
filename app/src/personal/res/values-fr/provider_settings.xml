@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_connect_title">Connexion IA</string>
+    <string name="ai_connect_active">Connexion active : %1$s · %2$s</string>
+    <string name="ai_connect_provider">Fournisseur</string>
+    <string name="ai_connect_models">Modèles recommandés</string>
+    <string name="ai_connect_key">Clé API</string>
+    <string name="ai_connect_reuse">Laisser vide pour utiliser la clé actuelle de ce fournisseur.</string>
+    <string name="ai_connect_info">Le test utilise un paiement fictif. En cas de succès, votre VPS conserve la clé chiffrée et envoie les avis de paiement au fournisseur choisi.</string>
+    <string name="ai_connect_test">Tester et utiliser</string>
+    <string name="ai_connect_testing">Test de la connexion…</string>
+    <string name="ai_connect_success">Connexion réussie !</string>
+    <string name="ai_connect_access">Vérifiez la clé API et votre accès au modèle.</string>
+    <string name="ai_connect_limit">Vérifiez votre crédit ou la limite de requêtes du fournisseur.</string>
+    <string name="ai_connect_format">Le modèle a renvoyé un résultat de paiement inutilisable.</string>
+    <string name="ai_connect_unavailable">Connexion impossible. Réessayez.</string>
+    <string name="ai_connect_session">Reconnectez-vous pour configurer la connexion.</string>
+    <string name="ai_connect_conflict">La connexion active a changé. Actualisez avant le test.</string>
+    <string name="ai_connect_retry">Actualiser</string>
+    <string name="ai_saved_title">Mes connexions</string>
+    <string name="ai_saved_in_use">En service</string>
+    <string name="ai_change_model">Changer de modèle</string>
+    <string name="ai_change_provider">Changer de fournisseur</string>
+    <string name="ai_price_100">≈ %1$s / 100 requêtes</string>
+    <string name="ai_price_basis">Estimation en USD pour 100 requêtes de 1 600 jetons en entrée et 260 en sortie en moyenne, avant déduction des crédits.</string>
+    <string name="ai_price_unknown">Tarif indisponible</string>
+</resources>

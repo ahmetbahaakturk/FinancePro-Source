@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_permissions_title">SMS ve bildirim izinleri</string>
+    <string name="capture_permissions_sms">SMS</string>
+    <string name="capture_permissions_push">Banka bildirimleri</string>
+    <string name="capture_permissions_allowed">Android izni açık</string>
+    <string name="capture_permissions_missing">Android izni kapalı</string>
+    <string name="capture_permissions_sms_retry">SMS izni kapalı. Android ayarlarına gitmek için anahtarı tekrar aç.</string>
+    <string name="capture_permissions_sms_help">Android uygulama ayarlarında İzinler bölümünü açıp SMS iznini ver.</string>
+    <string name="capture_permissions_banks">Banka uygulamalarını seç · %1$d seçili</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_permissions_title">Permissões de SMS e notificações</string>
+    <string name="capture_permissions_sms">SMS</string>
+    <string name="capture_permissions_push">Notificações bancárias</string>
+    <string name="capture_permissions_allowed">Acesso permitido no Android</string>
+    <string name="capture_permissions_missing">Acesso desativado no Android</string>
+    <string name="capture_permissions_sms_retry">O acesso a SMS está desativado. Toque novamente no interruptor para abrir as configurações do Android.</string>
+    <string name="capture_permissions_sms_help">Nas configurações do aplicativo, abra Permissões e permita o acesso a SMS.</string>
+    <string name="capture_permissions_banks">Escolher apps de bancos · Selecionados: %1$d</string>
+</resources>

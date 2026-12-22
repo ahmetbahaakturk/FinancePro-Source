@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="merchant_review_title">Mögliche Namen</string>
+    <string name="merchant_review_pending">Offene Zuordnungen · %1$d</string>
+    <string name="merchant_review_rows">%1$s · Buchungen: %2$d</string>
+    <string name="merchant_review_empty">Alle Namen sind zugeordnet. Neue Namen erscheinen hier.</string>
+    <string name="merchant_review_match">Namen zuordnen</string>
+    <string name="merchant_review_scope">Bisherige Buchungen: %1$d. Dieser Name und diese Kategorie gelten auch für künftige Treffer.</string>
+    <string name="merchant_review_category">Kategorie · %1$s</string>
+    <string name="merchant_review_apply">Zuordnung übernehmen</string>
+</resources>

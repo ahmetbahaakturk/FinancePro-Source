@@ -1,0 +1,105 @@
+{
+  "type": "object",
+  "properties": {
+    "groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "events": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            }
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "expense",
+              "income",
+              "transfer",
+              "ignore",
+              "pending"
+            ]
+          },
+          "amount_minor": {
+            "type": "integer"
+          },
+          "currency": {
+            "type": "string"
+          },
+          "amount_quote": {
+            "type": "string"
+          },
+          "merchant": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "",
+              "category_groceries",
+              "category_dining",
+              "category_coffee",
+              "category_transport",
+              "category_fuel",
+              "category_car",
+              "category_rent",
+              "category_bill",
+              "category_phone",
+              "category_subscription",
+              "category_shopping",
+              "category_clothing",
+              "category_health",
+              "category_education",
+              "category_entertainment",
+              "category_sport",
+              "category_travel",
+              "category_personal_care",
+              "category_pets",
+              "category_repairs",
+              "category_gifts",
+              "category_donation",
+              "category_tax",
+              "category_insurance",
+              "category_other",
+              "category_salary",
+              "category_rental_income",
+              "category_freelance",
+              "category_extra_income",
+              "category_investment",
+              "category_refund",
+              "category_gift_income"
+            ]
+          },
+          "matched_alias": {
+            "type": "string"
+          },
+          "prior": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "events",
+          "kind",
+          "amount_minor",
+          "currency",
+          "amount_quote",
+          "merchant",
+          "reference",
+          "category",
+          "matched_alias",
+          "prior"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "groups"
+  ],
+  "additionalProperties": false
+}

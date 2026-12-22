@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">الشخصي · Finansım Pro</string>
+    <string name="personal_auth_google">تسجيل الدخول باستخدام Google</string>
+    <string name="personal_auth_instruction">استخدم حساب Google المصرح له بالوصول إلى هذه الميزانية.</string>
+    <string name="personal_auth_checking">جارٍ التحقق من جلستك…</string>
+    <string name="personal_auth_denied">حساب Google هذا غير مصرح به أو انتهت صلاحية تسجيل الدخول.</string>
+    <string name="personal_auth_unavailable">تعذر الاتصال بخدمة تسجيل الدخول.</string>
+    <string name="personal_auth_unconfigured">لم يتم إعداد خدمة تسجيل الدخول بعد.</string>
+    <string name="personal_auth_retry">إعادة المحاولة</string>
+    <string name="personal_auth_sign_out">تسجيل الخروج</string>
+</resources>

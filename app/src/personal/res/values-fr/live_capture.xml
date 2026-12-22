@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="live_capture_title">Suivi automatique</string>
+    <string name="live_capture_consent">Votre fournisseur d’IA traite via votre VPS les nouveaux SMS, même sans montant, et les notifications des banques sélectionnées. Les messages de sécurité reconnus sont ignorés et les numéros de compte sont masqués.</string>
+    <string name="live_capture_sms">Paiements des nouveaux SMS</string>
+    <string name="live_capture_push">Paiements des applications bancaires choisies</string>
+    <string name="live_capture_permission">Ouvrir les autorisations SMS</string>
+    <string name="live_capture_waiting">Paiement en attente de traitement.</string>
+    <string name="live_capture_processed">Dernier traitement %1$s</string>
+    <string name="live_capture_retry">En attente de connexion. Une nouvelle tentative sera effectuée automatiquement.</string>
+    <string name="queue_phone_only">Sur le téléphone : %1$d · Vérification du serveur</string>
+    <string name="queue_last_counts">Sur le téléphone : %1$d · Dernier décompte du serveur : %2$d</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sample_payment_title">Zahlung testen</string>
+    <string name="sample_payment_intro">Teste einen Kaffeekauf, der per SMS und Bankmitteilung gemeldet wird. Dieser Test verwendet ein separates Buch mit Beispieldaten.</string>
+    <string name="sample_payment_working">Beispielzahlung wird geprüft…</string>
+    <string name="sample_payment_complete">Einmal gespeichert. Der Server hat die Bestätigung erhalten.</string>
+    <string name="sample_payment_pending">Zustellung ausstehend. Versuche es erneut.</string>
+    <string name="sample_payment_verify">Zustellung erneut prüfen</string>
+    <string name="sample_payment_run">Zahlungstest starten</string>
+    <string name="sample_payment_manual">Beispielausgabe manuell eingeben</string>
+    <string name="sample_payment_manual_origin">Manuell eingegeben</string>
+    <string name="sample_payment_sources">Quellen · SMS und Bankmitteilung</string>
+    <string name="sample_payment_signin">Melde dich erneut mit dem zugelassenen Google-Konto an.</string>
+    <string name="sample_payment_conflict">Installation oder Zustellung kollidiert mit einem bestehenden Eintrag. Prüfe das registrierte Gerät.</string>
+    <string name="sample_payment_unavailable">Der Zahlungsdienst ist nicht erreichbar oder hat unerwartet geantwortet. Versuche es erneut.</string>
+    <string name="sample_model_waiting">GPT-6 Luna wurde noch nicht mit Beispielnachrichten von Banken getestet.</string>
+    <string name="sample_model_score">GPT-6 Luna · %1$d von %2$d Tests mit Banknachrichten bestanden.</string>
+    <string name="sample_model_unavailable">Das Testergebnis des Modells ist derzeit nicht verfügbar.</string>
+</resources>

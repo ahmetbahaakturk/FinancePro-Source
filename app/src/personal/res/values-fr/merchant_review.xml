@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="merchant_review_title">Noms possibles</string>
+    <string name="merchant_review_pending">Noms à associer · %1$d</string>
+    <string name="merchant_review_rows">%1$s · Opérations : %2$d</string>
+    <string name="merchant_review_empty">Tous les noms sont associés. Les nouveaux noms apparaîtront ici.</string>
+    <string name="merchant_review_match">Associer le nom</string>
+    <string name="merchant_review_scope">Opérations existantes : %1$d. Ce nom et cette catégorie seront aussi appliqués aux prochaines correspondances.</string>
+    <string name="merchant_review_category">Catégorie · %1$s</string>
+    <string name="merchant_review_apply">Appliquer l’association</string>
+</resources>

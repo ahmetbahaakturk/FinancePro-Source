@@ -1,0 +1,34 @@
+name: financepro-personal-payments
+
+services:
+  payments:
+    image: ${FINANCEPRO_PAYMENTS_IMAGE:-financepro-personal-payments:local}
+    build: .
+    restart: unless-stopped
+    env_file: runtime.env
+    environment:
+      MODEL_EVALUATION_REPORT: /run/financepro-evaluations/luna.json
+    volumes:
+      - ./model-reports:/run/financepro-evaluations:ro
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    healthcheck:
+      test: ["CMD", "/payments", "healthcheck"]
+      interval: 20s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+    networks:
+      database:
+      gateway:
+        aliases: [financepro-payments]
+        gw_priority: 1
+
+networks:
+  database:
+    name: financepro-personal-db
+    external: true
+  gateway:
+    name: edge-public
+    external: true

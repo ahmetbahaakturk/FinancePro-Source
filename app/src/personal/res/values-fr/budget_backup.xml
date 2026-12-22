@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_title">Synchronisation du budget</string>
+    <string name="backup_about">Les modifications du budget et les pièces jointes sont enregistrées automatiquement sur votre VPS. Après une réinstallation, connectez-vous avec le même compte Google pour les retrouver.</string>
+    <string name="backup_last">Dernier enregistrement sur le VPS · %1$s</string>
+    <string name="backup_busy">Vérification du budget…</string>
+    <string name="backup_pending">Les modifications sont enregistrées sur le téléphone et en attente d’envoi au VPS.</string>
+    <string name="backup_saved">À jour avec le VPS</string>
+    <string name="backup_login">Reconnectez-vous avec Google pour accéder à votre sauvegarde.</string>
+    <string name="backup_conflict">Les budgets du téléphone et du serveur diffèrent. Choisissez la copie à conserver.</string>
+    <string name="backup_limit">La sauvegarde dépasse la limite de stockage.</string>
+    <string name="backup_initial">Le serveur n’a encore confirmé aucune sauvegarde.</string>
+    <string name="backup_now">Vérifier maintenant</string>
+    <string name="backup_use_server">Utiliser la copie du serveur</string>
+    <string name="backup_use_phone">Utiliser la copie du téléphone</string>
+    <string name="backup_replace_server">Le budget du téléphone remplacera celui de votre VPS.</string>
+    <string name="backup_replace_phone">Le budget de votre VPS remplacera celui du téléphone.</string>
+</resources>

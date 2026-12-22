@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_connect_title">KI-Verbindung</string>
+    <string name="ai_connect_active">Aktiv: %1$s · %2$s</string>
+    <string name="ai_connect_provider">Anbieter</string>
+    <string name="ai_connect_models">Empfohlene Modelle</string>
+    <string name="ai_connect_key">API-Schlüssel</string>
+    <string name="ai_connect_reuse">Leer lassen, um den aktuellen Schlüssel dieses Anbieters zu verwenden.</string>
+    <string name="ai_connect_info">Der Test verwendet eine Beispielzahlung. Bei Erfolg speichert dein VPS den Schlüssel verschlüsselt und sendet Zahlungsnachrichten an den gewählten Anbieter.</string>
+    <string name="ai_connect_test">Testen und verwenden</string>
+    <string name="ai_connect_testing">Verbindung wird getestet…</string>
+    <string name="ai_connect_success">Verbindung erfolgreich!</string>
+    <string name="ai_connect_access">Prüfe den API-Schlüssel und den Modellzugriff.</string>
+    <string name="ai_connect_limit">Prüfe Guthaben oder Anfragelimit beim Anbieter.</string>
+    <string name="ai_connect_format">Das Modell hat kein gültiges Zahlungsergebnis geliefert.</string>
+    <string name="ai_connect_unavailable">Verbindung fehlgeschlagen. Versuche es erneut.</string>
+    <string name="ai_connect_session">Melde dich erneut an, um die Verbindung einzurichten.</string>
+    <string name="ai_connect_conflict">Die aktive Verbindung wurde geändert. Lade die Einstellungen neu.</string>
+    <string name="ai_connect_retry">Neu laden</string>
+    <string name="ai_saved_title">Meine Verbindungen</string>
+    <string name="ai_saved_in_use">In Verwendung</string>
+    <string name="ai_change_model">Modell wechseln</string>
+    <string name="ai_change_provider">Anbieter wechseln</string>
+    <string name="ai_price_100">≈ %1$s / 100 Anfragen</string>
+    <string name="ai_price_basis">Schätzung in USD für 100 Anfragen mit durchschnittlich je 1.600 Eingabe- und 260 Ausgabetokens, vor Guthaben.</string>
+    <string name="ai_price_unknown">Preis nicht verfügbar</string>
+</resources>

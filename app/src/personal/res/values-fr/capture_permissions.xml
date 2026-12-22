@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_permissions_title">Autorisations SMS et notifications</string>
+    <string name="capture_permissions_sms">SMS</string>
+    <string name="capture_permissions_push">Notifications bancaires</string>
+    <string name="capture_permissions_allowed">Accès Android autorisé</string>
+    <string name="capture_permissions_missing">Accès Android désactivé</string>
+    <string name="capture_permissions_sms_retry">L’accès aux SMS est désactivé. Touchez de nouveau l’interrupteur pour ouvrir les paramètres Android.</string>
+    <string name="capture_permissions_sms_help">Dans les paramètres Android de l’application, ouvrez Autorisations et autorisez les SMS.</string>
+    <string name="capture_permissions_banks">Choisir les applis bancaires · Sélection : %1$d</string>
+</resources>

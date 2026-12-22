@@ -1,0 +1,65 @@
+[
+  {
+    "name": "two channels describe one purchase",
+    "input": {"events": [
+      {"id":"e1","source":"Örnek Banka","channel":"push","received_at":"10:01","text":"1617 ile biten kartınızla Ada Fırın'da 174,50 TL harcadınız. İşlem no X73."},
+      {"id":"e2","source":"Örnek Banka","channel":"sms","received_at":"10:03","text":"Kart 1617, işlem X73. Ada Fırın ödeme tutarı 174,50 TRY. Kullanılabilir limit 22.600 TL."}
+    ]},
+    "expected": [{"event_ids":["e1","e2"],"action":"create","kind":"expense","amount_minor":17450,"currency":"TRY","target":null}]
+  },
+  {
+    "name": "two purchases with matching amounts",
+    "input": {"events": [
+      {"id":"e1","source":"Örnek Banka","channel":"push","received_at":"10:01","text":"Ada Fırın · 174,50 TL ödendi. Kart 1617, işlem X73."},
+      {"id":"e2","source":"Örnek Banka","channel":"sms","received_at":"10:04","text":"Kart 1617, işlem X79. Ada Fırın ödeme tutarı 174,50 TRY. Ödeme tamamlandı."}
+    ]},
+    "expected": [
+      {"event_ids":["e1"],"action":"create","kind":"expense","amount_minor":17450,"currency":"TRY","target":null},
+      {"event_ids":["e2"],"action":"create","kind":"expense","amount_minor":17450,"currency":"TRY","target":null}
+    ]
+  },
+  {
+    "name": "two legs between owned accounts",
+    "input": {"owned_accounts":[{"bank":"Ada Banka","suffix":"2200"},{"bank":"Kıyı Banka","suffix":"4400"}],"events":[
+      {"id":"e1","source":"Ada Banka","channel":"push","received_at":"14:01","text":"2200 hesabınızdan Kıyı Banka 4400 hesabına 3.850,00 TL FAST gönderildi. Sorgu no 88120."},
+      {"id":"e2","source":"Kıyı Banka","channel":"sms","received_at":"14:03","text":"4400 hesabınıza Ada Banka 2200 hesabından 3.850,00 TL ulaştı. FAST sorgu no 88120."}
+    ]},
+    "expected": [{"event_ids":["e1","e2"],"action":"neutral","kind":"transfer","amount_minor":385000,"currency":"TRY","target":null}]
+  },
+  {
+    "name": "late SMS attaches to an existing expense",
+    "input": {"prior_records":[{"id":"r14","kind":"expense","amount_minor":17450,"currency":"TRY","source":"Örnek Banka","evidence":"10:01 · Ada Fırın · kart 1617 · ödeme tamamlandı · işlem no X73"}],"events":[
+      {"id":"e8","source":"Örnek Banka","channel":"sms","received_at":"10:29","text":"Kart 1617 ile Ada Fırın'da saat 10:01'de 174,50 TL ödeme tamamlandı. İşlem no X73."}
+    ]},
+    "expected": [{"event_ids":["e8"],"action":"attach","kind":"expense","amount_minor":17450,"currency":"TRY","target":"r14"}]
+  },
+  {
+    "name": "late matching leg of an existing own transfer",
+    "input": {"owned_accounts":[{"bank":"Ada Banka","suffix":"2200"},{"bank":"Kıyı Banka","suffix":"4400"}],"prior_records":[
+      {"id":"r41","kind":"transfer","amount_minor":385000,"currency":"TRY","source":"Ada Banka","evidence":"14:01 · 2200 hesabınızdan kendi 4400 hesabınıza FAST gönderildi · sorgu 88120"}
+    ],"events":[
+      {"id":"e9","source":"Kıyı Banka","channel":"sms","received_at":"14:28","text":"Ada Banka 2200 hesabından 4400 hesabınıza 3.850 TL geldi. FAST sorgu no 88120."}
+    ]},
+    "expected": [{"event_ids":["e9"],"action":"attach","kind":"transfer","amount_minor":385000,"currency":"TRY","target":"r41"}]
+  },
+  {
+    "name": "ambiguous late evidence with two possible purchases",
+    "input": {"prior_records":[
+      {"id":"r41","kind":"expense","amount_minor":17450,"currency":"TRY","evidence":"10:01 · Ada Fırın · kart 1617 · işlem X73"},
+      {"id":"r44","kind":"expense","amount_minor":17450,"currency":"TRY","evidence":"10:03 · Ada Fırın · kart 1617 · işlem X79"}
+    ],"events":[
+      {"id":"e5","source":"Örnek Banka","channel":"sms","received_at":"10:29","text":"Ada Fırın'da 1617 kartınızla 174,50 TL ödendi."}
+    ]},
+    "expected": [{"event_ids":["e5"],"action":"pending","kind":"none","amount_minor":0,"currency":"","target":null}]
+  },
+  {
+    "name": "income uses deposit amount",
+    "input": {"events":[{"id":"e7","source":"Kıyı Banka","channel":"sms","received_at":"09:14","text":"Örnek Stüdyo maaş ödemeniz hesabınıza yatırıldı. Ödeme tutarı 27.405,20 TL, yeni bakiyeniz 43.115,10 TL."}]},
+    "expected": [{"event_ids":["e7"],"action":"create","kind":"income","amount_minor":2740520,"currency":"TRY","target":null}]
+  },
+  {
+    "name": "verification text is outside totals",
+    "input": {"events":[{"id":"e1","source":"Örnek Banka","channel":"sms","received_at":"11:10","text":"350 TL tutarındaki alışveriş talebinizi onaylamak için tek kullanımlık şifreniz 000000. Kodunuzu paylaşmayın."}]},
+    "expected": [{"event_ids":["e1"],"action":"ignore","kind":"none","amount_minor":0,"currency":"","target":null}]
+  }
+]

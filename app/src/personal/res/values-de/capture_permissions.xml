@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_permissions_title">SMS- und Benachrichtigungszugriff</string>
+    <string name="capture_permissions_sms">SMS</string>
+    <string name="capture_permissions_push">Bankbenachrichtigungen</string>
+    <string name="capture_permissions_allowed">Android-Zugriff erlaubt</string>
+    <string name="capture_permissions_missing">Android-Zugriff aus</string>
+    <string name="capture_permissions_sms_retry">Der SMS-Zugriff ist aus. Betätige den Schalter erneut, um die Android-Einstellungen zu öffnen.</string>
+    <string name="capture_permissions_sms_help">Öffne in den Android-App-Einstellungen die Berechtigungen und erlaube SMS.</string>
+    <string name="capture_permissions_banks">Bank-Apps auswählen · Ausgewählt: %1$d</string>
+</resources>

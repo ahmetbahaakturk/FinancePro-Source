@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sample_payment_title">Payment test</string>
+    <string name="sample_payment_intro">Try a sample coffee purchase sent by SMS and bank notification. This test has its own ledger and uses only sample data.</string>
+    <string name="sample_payment_working">Checking the sample payment…</string>
+    <string name="sample_payment_complete">Saved once. The server received the receipt.</string>
+    <string name="sample_payment_pending">Delivery is pending. Retry to continue.</string>
+    <string name="sample_payment_verify">Verify delivery again</string>
+    <string name="sample_payment_run">Run payment test</string>
+    <string name="sample_payment_manual">Enter this sample expense manually</string>
+    <string name="sample_payment_manual_origin">Entered manually</string>
+    <string name="sample_payment_sources">Sources · SMS and bank notification</string>
+    <string name="sample_payment_signin">Sign in again with the authorized Google account.</string>
+    <string name="sample_payment_conflict">The installation or delivery conflicts with an existing record. Check the registered device.</string>
+    <string name="sample_payment_unavailable">The payment service is unavailable or returned an unexpected result. Retry to continue.</string>
+    <string name="sample_model_waiting">GPT-6 Luna is waiting for its first test with sample bank messages.</string>
+    <string name="sample_model_score">GPT-6 Luna · %1$d of %2$d bank message scenarios passed.</string>
+    <string name="sample_model_unavailable">The model test result is currently unavailable.</string>
+</resources>

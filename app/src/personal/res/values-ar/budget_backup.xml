@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_title">مزامنة الميزانية</string>
+    <string name="backup_about">تُحفظ تغييرات الميزانية والمرفقات تلقائيًا على خادمك الخاص. بعد إعادة تثبيت التطبيق، سجّل الدخول بحساب Google نفسه لاستعادتها.</string>
+    <string name="backup_last">آخر حفظ على الخادم · %1$s</string>
+    <string name="backup_busy">جارٍ التحقق من الميزانية…</string>
+    <string name="backup_pending">التغييرات محفوظة على الهاتف وتنتظر إرسالها إلى الخادم.</string>
+    <string name="backup_saved">الميزانية محدّثة على الخادم</string>
+    <string name="backup_login">سجّل الدخول إلى Google مجددًا للوصول إلى نسختك الاحتياطية.</string>
+    <string name="backup_conflict">تختلف ميزانية الهاتف عن ميزانية الخادم. اختر النسخة التي تريد الاحتفاظ بها.</string>
+    <string name="backup_limit">تتجاوز النسخة الاحتياطية حد التخزين.</string>
+    <string name="backup_initial">لم يؤكد الخادم أي نسخة احتياطية بعد.</string>
+    <string name="backup_now">تحقّق الآن</string>
+    <string name="backup_use_server">استخدام نسخة الخادم</string>
+    <string name="backup_use_phone">استخدام نسخة الهاتف</string>
+    <string name="backup_replace_server">ستحل ميزانية هذا الهاتف محل الميزانية المحفوظة على خادمك.</string>
+    <string name="backup_replace_phone">ستحل الميزانية المحفوظة على خادمك محل ميزانية هذا الهاتف.</string>
+</resources>

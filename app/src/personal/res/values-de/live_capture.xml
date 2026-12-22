@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="live_capture_title">Automatische Buchungen</string>
+    <string name="live_capture_consent">Der gewählte KI-Anbieter verarbeitet über deinen VPS neue SMS, auch ohne Geldbetrag, und Mitteilungen der ausgewählten Banken. Erkannte Sicherheitsnachrichten werden übersprungen und Kontonummern maskiert.</string>
+    <string name="live_capture_sms">Zahlungen aus neuen SMS</string>
+    <string name="live_capture_push">Zahlungen aus gewählten Bank-Apps</string>
+    <string name="live_capture_permission">SMS-Berechtigung öffnen</string>
+    <string name="live_capture_waiting">Zahlung wartet auf Verarbeitung.</string>
+    <string name="live_capture_processed">Zuletzt verarbeitet %1$s</string>
+    <string name="live_capture_retry">Warten auf Verbindung. Der nächste Versuch erfolgt automatisch.</string>
+    <string name="queue_phone_only">Auf dem Gerät: %1$d · Server wird geprüft</string>
+    <string name="queue_last_counts">Auf dem Gerät: %1$d · Zuletzt auf dem Server: %2$d</string>
+</resources>

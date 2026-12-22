@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="live_capture_title">Pencatatan otomatis</string>
+    <string name="live_capture_consent">Penyedia AI pilihan Anda memproses SMS baru, termasuk yang tanpa nominal, dan notifikasi dari bank pilihan melalui VPS Anda. Pesan keamanan yang dikenali dilewati dan nomor rekening disamarkan.</string>
+    <string name="live_capture_sms">Pembayaran dari SMS baru</string>
+    <string name="live_capture_push">Pembayaran dari aplikasi bank pilihan</string>
+    <string name="live_capture_permission">Buka pengaturan izin SMS</string>
+    <string name="live_capture_waiting">Pembayaran menunggu diproses.</string>
+    <string name="live_capture_processed">Terakhir diproses %1$s</string>
+    <string name="live_capture_retry">Menunggu koneksi. Sistem akan mencoba lagi secara otomatis.</string>
+    <string name="queue_phone_only">Di ponsel: %1$d · Memeriksa server</string>
+    <string name="queue_last_counts">Di ponsel: %1$d · Jumlah terakhir di server: %2$d</string>
+</resources>

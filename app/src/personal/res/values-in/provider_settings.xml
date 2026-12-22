@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_connect_title">Koneksi AI</string>
+    <string name="ai_connect_active">Aktif: %1$s · %2$s</string>
+    <string name="ai_connect_provider">Penyedia</string>
+    <string name="ai_connect_models">Model yang disarankan</string>
+    <string name="ai_connect_key">Kunci API</string>
+    <string name="ai_connect_reuse">Kosongkan untuk memakai kunci saat ini dari penyedia ini.</string>
+    <string name="ai_connect_info">Pengujian memakai contoh pembayaran. Jika berhasil, VPS Anda menyimpan kunci dalam bentuk terenkripsi dan mengirim pemberitahuan pembayaran ke penyedia yang dipilih.</string>
+    <string name="ai_connect_test">Uji dan gunakan</string>
+    <string name="ai_connect_testing">Menguji koneksi…</string>
+    <string name="ai_connect_success">Koneksi berhasil!</string>
+    <string name="ai_connect_access">Periksa kunci API dan akses ke model ini.</string>
+    <string name="ai_connect_limit">Periksa saldo atau batas permintaan penyedia.</string>
+    <string name="ai_connect_format">Model gagal mengembalikan hasil pembayaran yang valid.</string>
+    <string name="ai_connect_unavailable">Koneksi gagal. Coba lagi.</string>
+    <string name="ai_connect_session">Masuk kembali untuk mengatur koneksi.</string>
+    <string name="ai_connect_conflict">Koneksi aktif berubah. Muat ulang sebelum menguji.</string>
+    <string name="ai_connect_retry">Muat ulang</string>
+    <string name="ai_saved_title">Koneksi saya</string>
+    <string name="ai_saved_in_use">Sedang digunakan</string>
+    <string name="ai_change_model">Ganti model</string>
+    <string name="ai_change_provider">Ganti penyedia</string>
+    <string name="ai_price_100">≈ %1$s / 100 permintaan</string>
+    <string name="ai_price_basis">Perkiraan dalam USD untuk 100 permintaan, masing-masing dengan rata-rata 1.600 token masukan dan 260 token keluaran, sebelum kredit.</string>
+    <string name="ai_price_unknown">Harga tidak tersedia</string>
+</resources>

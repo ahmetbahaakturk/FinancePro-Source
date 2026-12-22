@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_title">Bütçe ve VPS</string>
+    <string name="backup_about">Bütçendeki değişiklikler ve ekler otomatik olarak VPS’ine kaydedilir. Uygulamayı yeniden kurduğunda aynı Google hesabıyla geri yükleyebilirsin.</string>
+    <string name="backup_last">VPS’e son kayıt · %1$s</string>
+    <string name="backup_busy">Bütçen kontrol ediliyor…</string>
+    <string name="backup_pending">Değişiklikler telefonda kayıtlı, VPS’e aktarılmayı bekliyor.</string>
+    <string name="backup_saved">VPS ile güncel</string>
+    <string name="backup_login">Yedeğine erişmek için Google hesabından çıkıp tekrar giriş yap.</string>
+    <string name="backup_conflict">Telefondaki ve sunucudaki bütçe farklı. Hangi kopyayı koruyacağını seç.</string>
+    <string name="backup_limit">Yedek depolama sınırını aşıyor.</string>
+    <string name="backup_initial">Sunucu henüz bir yedeği doğrulamadı.</string>
+    <string name="backup_now">Şimdi kontrol et</string>
+    <string name="backup_use_server">Sunucudaki kopyayı kullan</string>
+    <string name="backup_use_phone">Telefondaki kopyayı kullan</string>
+    <string name="backup_replace_server">VPS’teki bütçenin yerine bu telefondaki bütçe kaydedilecek.</string>
+    <string name="backup_replace_phone">Bu telefondaki bütçenin yerine VPS’teki bütçe yüklenecek.</string>
+</resources>

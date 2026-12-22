@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sample_payment_title">Uji pembayaran</string>
+    <string name="sample_payment_intro">Coba pembelian kopi contoh yang dilaporkan lewat SMS dan notifikasi bank. Pengujian ini menggunakan buku transaksi terpisah dengan data contoh.</string>
+    <string name="sample_payment_working">Memeriksa pembayaran contoh…</string>
+    <string name="sample_payment_complete">Disimpan satu kali. Server telah menerima konfirmasi.</string>
+    <string name="sample_payment_pending">Pengiriman tertunda. Coba lagi untuk melanjutkan.</string>
+    <string name="sample_payment_verify">Periksa kembali pengiriman</string>
+    <string name="sample_payment_run">Mulai uji pembayaran</string>
+    <string name="sample_payment_manual">Masukkan pengeluaran contoh ini secara manual</string>
+    <string name="sample_payment_manual_origin">Dimasukkan secara manual</string>
+    <string name="sample_payment_sources">Sumber · SMS dan notifikasi bank</string>
+    <string name="sample_payment_signin">Masuk kembali dengan akun Google yang diizinkan.</string>
+    <string name="sample_payment_conflict">Instalasi atau pengiriman berbenturan dengan data yang ada. Periksa perangkat yang terdaftar.</string>
+    <string name="sample_payment_unavailable">Layanan pembayaran tidak tersedia atau memberikan hasil tak terduga. Coba lagi.</string>
+    <string name="sample_model_waiting">GPT-6 Luna belum diuji dengan contoh pesan bank.</string>
+    <string name="sample_model_score">GPT-6 Luna · Lulus %1$d dari %2$d skenario pesan bank.</string>
+    <string name="sample_model_unavailable">Hasil pengujian model belum dapat diakses.</string>
+</resources>

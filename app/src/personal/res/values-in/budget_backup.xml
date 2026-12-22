@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_title">Sinkronisasi anggaran</string>
+    <string name="backup_about">Perubahan anggaran dan lampiran otomatis disimpan ke VPS Anda. Setelah memasang ulang aplikasi, masuk dengan akun Google yang sama untuk memulihkannya.</string>
+    <string name="backup_last">Terakhir disimpan di VPS · %1$s</string>
+    <string name="backup_busy">Memeriksa anggaran…</string>
+    <string name="backup_pending">Perubahan tersimpan di ponsel dan menunggu dikirim ke VPS.</string>
+    <string name="backup_saved">Data sesuai dengan VPS</string>
+    <string name="backup_login">Masuk lagi dengan Google untuk mengakses cadangan.</string>
+    <string name="backup_conflict">Anggaran di ponsel dan server berbeda. Pilih salinan yang ingin disimpan.</string>
+    <string name="backup_limit">Cadangan melebihi batas penyimpanan.</string>
+    <string name="backup_initial">Server belum mengonfirmasi cadangan apa pun.</string>
+    <string name="backup_now">Periksa sekarang</string>
+    <string name="backup_use_server">Gunakan salinan server</string>
+    <string name="backup_use_phone">Gunakan salinan ponsel</string>
+    <string name="backup_replace_server">Anggaran di ponsel ini akan menggantikan anggaran di VPS Anda.</string>
+    <string name="backup_replace_phone">Anggaran di VPS Anda akan menggantikan anggaran di ponsel ini.</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_connect_title">Conexão de IA</string>
+    <string name="ai_connect_active">Ativa: %1$s · %2$s</string>
+    <string name="ai_connect_provider">Provedor</string>
+    <string name="ai_connect_models">Modelos recomendados</string>
+    <string name="ai_connect_key">Chave de API</string>
+    <string name="ai_connect_reuse">Deixe em branco para usar a chave atual deste provedor.</string>
+    <string name="ai_connect_info">O teste usa um pagamento fictício. Se funcionar, seu VPS guarda a chave criptografada e envia os avisos de pagamento ao provedor escolhido.</string>
+    <string name="ai_connect_test">Testar e usar</string>
+    <string name="ai_connect_testing">Testando a conexão…</string>
+    <string name="ai_connect_success">Conexão bem-sucedida!</string>
+    <string name="ai_connect_access">Confira a chave de API e o acesso ao modelo.</string>
+    <string name="ai_connect_limit">Confira o saldo ou o limite de solicitações do provedor.</string>
+    <string name="ai_connect_format">O modelo não retornou um resultado de pagamento válido.</string>
+    <string name="ai_connect_unavailable">Não foi possível conectar. Tente novamente.</string>
+    <string name="ai_connect_session">Entre novamente para configurar a conexão.</string>
+    <string name="ai_connect_conflict">A conexão ativa mudou. Atualize antes de testar.</string>
+    <string name="ai_connect_retry">Atualizar</string>
+    <string name="ai_saved_title">Minhas conexões</string>
+    <string name="ai_saved_in_use">Em uso</string>
+    <string name="ai_change_model">Alterar modelo</string>
+    <string name="ai_change_provider">Trocar provedor</string>
+    <string name="ai_price_100">≈ %1$s / 100 solicitações</string>
+    <string name="ai_price_basis">Estimativa em USD para 100 solicitações com média de 1.600 tokens de entrada e 260 de saída por solicitação, antes dos créditos.</string>
+    <string name="ai_price_unknown">Preço indisponível</string>
+</resources>

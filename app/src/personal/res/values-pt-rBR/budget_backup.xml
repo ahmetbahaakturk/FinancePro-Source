@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_title">Sincronização do orçamento</string>
+    <string name="backup_about">As alterações no orçamento e os anexos são salvos automaticamente no seu VPS. Após reinstalar o app, entre com a mesma conta do Google para restaurá-los.</string>
+    <string name="backup_last">Último salvamento no VPS · %1$s</string>
+    <string name="backup_busy">Verificando o orçamento…</string>
+    <string name="backup_pending">As alterações estão salvas no celular e aguardam envio ao VPS.</string>
+    <string name="backup_saved">Em dia com o VPS</string>
+    <string name="backup_login">Entre novamente com o Google para acessar o backup.</string>
+    <string name="backup_conflict">Os orçamentos do celular e do servidor são diferentes. Escolha qual cópia manter.</string>
+    <string name="backup_limit">O backup excede o limite de armazenamento.</string>
+    <string name="backup_initial">O servidor ainda não confirmou um backup.</string>
+    <string name="backup_now">Verificar agora</string>
+    <string name="backup_use_server">Usar cópia do servidor</string>
+    <string name="backup_use_phone">Usar cópia do celular</string>
+    <string name="backup_replace_server">O orçamento deste celular substituirá o orçamento no seu VPS.</string>
+    <string name="backup_replace_phone">O orçamento do seu VPS substituirá o orçamento deste celular.</string>
+</resources>

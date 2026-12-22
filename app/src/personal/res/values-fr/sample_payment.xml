@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sample_payment_title">Test de paiement</string>
+    <string name="sample_payment_intro">Teste un achat de café reçu par SMS et par notification bancaire. Ce test utilise un registre distinct avec des données fictives.</string>
+    <string name="sample_payment_working">Vérification du paiement fictif…</string>
+    <string name="sample_payment_complete">Enregistré une seule fois. Le serveur a reçu la confirmation.</string>
+    <string name="sample_payment_pending">La livraison est en attente. Réessaie pour continuer.</string>
+    <string name="sample_payment_verify">Vérifier à nouveau la livraison</string>
+    <string name="sample_payment_run">Lancer le test de paiement</string>
+    <string name="sample_payment_manual">Saisir cette dépense fictive à la main</string>
+    <string name="sample_payment_manual_origin">Saisie manuellement</string>
+    <string name="sample_payment_sources">Sources · SMS et notification bancaire</string>
+    <string name="sample_payment_signin">Reconnecte-toi avec le compte Google autorisé.</string>
+    <string name="sample_payment_conflict">L’installation ou la livraison est en conflit avec une entrée existante. Vérifie l’appareil enregistré.</string>
+    <string name="sample_payment_unavailable">Le service de paiement est indisponible ou a renvoyé une réponse inattendue. Réessaie.</string>
+    <string name="sample_model_waiting">GPT-6 Luna attend son premier test avec des exemples de messages bancaires.</string>
+    <string name="sample_model_score">GPT-6 Luna · %1$d scénarios de messages bancaires réussis sur %2$d.</string>
+    <string name="sample_model_unavailable">Le résultat du test du modèle est actuellement indisponible.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_permissions_title">SMS and notification permissions</string>
+    <string name="capture_permissions_sms">SMS</string>
+    <string name="capture_permissions_push">Bank notifications</string>
+    <string name="capture_permissions_allowed">Android access granted</string>
+    <string name="capture_permissions_missing">Android access off</string>
+    <string name="capture_permissions_sms_retry">SMS access is off. Turn the switch on again to open Android settings.</string>
+    <string name="capture_permissions_sms_help">In Android app settings, open Permissions and allow SMS.</string>
+    <string name="capture_permissions_banks">Choose bank apps · %1$d selected</string>
+</resources>

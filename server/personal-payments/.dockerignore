@@ -1,0 +1,17 @@
+**
+!*.go
+!live_schema.json
+!message_schema.json
+!message_categories.json
+!go.mod
+!go.sum
+!migrations/
+!migrations/*.sql
+!internal/
+!internal/modelreport/
+!internal/modelreport/*.go
+!cmd/
+!cmd/model-eval/
+!cmd/model-eval/cases.json
+!cmd/model-eval/schema.json
+!cmd/model-eval/instructions.txt

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="merchant_review_title">الأسماء المحتملة</string>
+    <string name="merchant_review_pending">أسماء بانتظار المطابقة · %1$d</string>
+    <string name="merchant_review_rows">%1$s · عدد المعاملات: %2$d</string>
+    <string name="merchant_review_empty">تمت مطابقة جميع الأسماء. ستظهر الأسماء الجديدة هنا.</string>
+    <string name="merchant_review_match">مطابقة الاسم</string>
+    <string name="merchant_review_scope">عدد المعاملات الحالية: %1$d. سيُطبَّق هذا الاسم وهذه الفئة عليها وعلى المعاملات المطابقة مستقبلاً.</string>
+    <string name="merchant_review_category">الفئة · %1$s</string>
+    <string name="merchant_review_apply">تطبيق المطابقة</string>
+</resources>

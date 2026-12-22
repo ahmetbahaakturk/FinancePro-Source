@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_permissions_title">أذونات الرسائل النصية والإشعارات</string>
+    <string name="capture_permissions_sms">الرسائل النصية</string>
+    <string name="capture_permissions_push">إشعارات البنوك</string>
+    <string name="capture_permissions_allowed">إذن أندرويد مُفعّل</string>
+    <string name="capture_permissions_missing">إذن أندرويد غير مُفعّل</string>
+    <string name="capture_permissions_sms_retry">إذن الرسائل النصية غير مُفعّل. اضغط على المفتاح مجددًا لفتح إعدادات أندرويد.</string>
+    <string name="capture_permissions_sms_help">افتح الأذونات في إعدادات التطبيق على أندرويد واسمح بالوصول إلى الرسائل النصية.</string>
+    <string name="capture_permissions_banks">اختر تطبيقات البنوك · عدد التطبيقات المحددة: %1$d</string>
+</resources>
