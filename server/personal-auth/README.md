@@ -4,9 +4,9 @@ The personal Android edition uses a dedicated Supabase Auth instance on the VPS.
 
 ## Server configuration
 
-1. Create a Google **Web application** OAuth client with the exact HTTPS callback above. If the OAuth consent screen is in Testing, add the owner account as a test user. [Supabase OAuth setup](https://supabase.com/docs/guides/self-hosting/self-hosted-oauth)
+1. Create a Google **Web application** OAuth client with your own HTTPS Auth base followed by `/callback`. If the OAuth consent screen is in Testing, add the owner account as a test user. [Supabase OAuth setup](https://supabase.com/docs/guides/self-hosting/self-hosted-oauth)
 2. Give `financepro_auth` the `CONNECT` privilege on `financepro_personal`. Install the hooks with PostgreSQL 17 as administrator, replacing the fictional email with your own verified lowercase Google address. Use `psql -d financepro_personal -v owner_email=owner@example.invalid -f auth-hooks.sql`. It creates the Auth schema for this role, configures the role's migration search path and installs the enrollment and token hooks. The role needs no access to the app schema.
-3. Provide the values in `.env.example` as root-owned configuration and start the Compose service. The public signing issuer is the Auth base URL. The service joins `financepro-personal-db` and `edge-public` and uses Docker port 9999.
+3. Copy [`.env.example`](.env.example) to a private `.env` in this directory, replace the placeholders with your own server values and start the Compose service. The public signing issuer is the Auth base URL. The service joins `financepro-personal-db` and `edge-public` and uses Docker port 9999.
 4. Replace `finance.example.invalid` with your Auth hostname in the gateway snippets. Install them in `/etc/nginx/conf.d/financepro-auth/` inside the gateway container and include `locations.conf` in the apex HTTPS server. Test the gateway configuration before reloading. The gateway exposes Google PKCE authorization, callback, token exchange and refresh, user validation, and local-session logout.
 
 ## Owner enforcement

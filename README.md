@@ -2,7 +2,26 @@
 
 FinancePro is an Android app for a single personal budget. It uses Kotlin, Jetpack Compose, Material 3, and a local SQLite database. Android 9 and later are supported.
 
+[Türkçe kullanım rehberi](KULLANIM.md) · [Data flows and privacy](PRIVACY.md) · [Security and safe testing](SECURITY.md)
+
+## Choose an edition
+
+| If you want to… | Start with | What to expect |
+| --- | --- | --- |
+| Keep your budget on this phone | `publicDebug` | No account or Internet permission. You can review selected notifications and confirm each entry. Removing app data can permanently erase the budget. |
+| Sync to your own server | `personalDebug` | [Configure your services](#self-hosting-the-personal-edition) and sign in with the allowed Google account. Backup starts on sign-in, including notes and attachments. |
+| Record transactions automatically | Configured personal edition | Connect your own AI account, then enable only the sources you want. Model calls can cost money. Verify automatic entries against your bank records. |
+
+**Try it locally first.** Build the public edition, open **More → Sample data** and add a fictional expense. View it under **Transactions** and check the chart for the same currency. Leaving the preview discards the change. No notification or SMS permission is needed.
+
+> [!WARNING]
+> SMS tracking can forward private messages from any sender, even without an amount. Filtering can miss personal details and security codes. For selected app notifications alone, leave SMS off. Turning off tracking cannot recall messages already accepted by a server. [Review the data flow before enabling capture](PRIVACY.md#one-automatic-payment-from-phone-to-ledger).
+
+This repository supplies source code. It includes no hosted service, shared provider credentials or preconfigured APK. Build personal from reviewed source. Whoever configures a personal APK chooses where it sends data.
+
 ## Run locally
+
+Use Android SDK Platform 37.0 and the Gradle wrapper. The [Gradle daemon configuration](gradle/gradle-daemon-jvm.properties) requests JDK 25.
 
 Open this directory in Android Studio and choose an edition under **Build Variants**. The default `publicDebug` variant keeps the Play application ID `com.financepro.budget`. Select `personalDebug` for the separately installable `com.financepro.budget.personal`. Each edition has its own launcher entry, local budget, notification grants and attachment provider.
 
@@ -32,13 +51,13 @@ FinancePro uses the Graphite and Cobalt light and dark themes. The navigation dr
 
 The debt, recurring-plan, and saved-contact editors ask before discarding edits. Open date and time pickers can restore a tentative selection after rotation. If the local database cannot be read at startup, the app offers a retry.
 
-### Self-hosting the personal edition
+## Self-hosting the personal edition
 
 A fresh checkout builds both editions without credentials. Public works locally. Personal shows the unconfigured sign-in screen and skips remote work, including previously scheduled jobs, until all three settings are valid. Each installation is for one owner on their own server.
 
-1. Follow the [Auth setup](server/personal-auth/README.md) with your Google OAuth web client and verified Google email. Use the same HTTPS Auth base for `FINANCEPRO_AUTH_PUBLIC_URL` and the payment service's `AUTH_ISSUER`. Set `FINANCEPRO_PERSONAL_OWNER_EMAIL` in its private `runtime.env`. Replace the example hosts in both Nginx templates, including the backup location.
+1. Follow the [Auth setup](server/personal-auth/README.md) with your Google OAuth web client and verified Google email. Use the same HTTPS Auth base for `FINANCEPRO_AUTH_PUBLIC_URL` and the payment service's `AUTH_ISSUER`. Set `FINANCEPRO_PERSONAL_OWNER_EMAIL` in the payments service’s private `runtime.env`. Replace the example hosts in both Nginx templates, including the backup location.
 2. Follow the [payments setup](server/personal-payments/README.md) for PostgreSQL, migrations and grants. For backups, message delivery and provider settings, supply `FINANCEPRO_BACKUP_KEY` on the server only. Generate 32 random bytes encoded as standard Base64 for a new database. Preserve the existing key for upgrades and [recovery](server/personal-payments/BACKUP_OPERATIONS.md).
-3. Copy [`.env.example`](.env.example) to the ignored root `.env` and replace the fictional values below. Keep the server environment files separate.
+3. Copy [`.env.example`](.env.example) to the ignored root `.env` and replace the fictional values below. Use unquoted values. See [where each credential belongs](SECURITY.md#keep-configuration-separate).
 
 ```properties
 FINANCEPRO_PERSONAL_AUTH_URL=https://finance.example.invalid/financepro-auth/v1
@@ -48,9 +67,14 @@ FINANCEPRO_PERSONAL_OWNER_EMAIL=owner@example.invalid
 
 Gradle properties override matching environment variables. Supplying any of the three externally disables the `.env` fallback for the entire group. Use HTTPS bases without credentials, queries or fragments. A configured personal APK contains both addresses and a guessable email digest. Keep it private. Use a separate installation for a different owner or server to avoid reusing existing sessions, pending messages and budgets.
 
-4. Build `personalDebug`, sign in and open **More → App settings → AI connection** to test and save your own provider key. Keep OAuth secrets, provider credentials and database keys out of Android settings. Sign-in starts budget sync independently of AI. SMS and notification capture are separate opt-ins. Try **Payment test** with the fictional coffee purchase before enabling either source.
+Rebuild `personalDebug` after changing the settings. Sign in and check **More → Budget sync** before adding real records. SMS and automatic notification capture start off. They can upload messages to the server before a provider key is configured. Pending messages can be processed later using the provider active at that time.
 
-### Personal features
+| Test | What it checks | Provider usage |
+| --- | --- | --- |
+| **More → Payment test** | Delivery and duplicate handling with a fictional coffee purchase in a separate sample ledger | No model call |
+| **More → App settings → AI connection → Test and use** | A real request with a fictional purchase. Success activates the selected connection. | May incur charges on your provider account |
+
+## Personal features
 
 The personal APK opens the budget after Google sign-in. Its dedicated Auth service verifies the owner. Sign out in More. [Personal Google sign-in](server/personal-auth/README.md)
 
@@ -58,7 +82,7 @@ The personal APK opens the budget after Google sign-in. Its dedicated Auth servi
 
 Open **More → Budget sync** to see whether edits are waiting or the VPS has confirmed them. Reinstalling and signing in online with the same Google account restores the last confirmed snapshot to an empty installation. Independent edits on both sides prompt a choice before replacement. Local edits awaiting upload are recoverable only from the old installation. Grant SMS and notification access again when needed. The archive limit is 512 MiB including attachments, with a 16 MiB index limit. Recovery after loss of the VPS itself requires a separate backup of its database and encryption key.
 
-**24 November 2026.** The personal edition includes **More → Payment test → Run payment test**. The rehearsal uses your configured payments service. Two fictional sources produce one TRY 150.00 coffee expense in a dedicated local sample database. Repeating the delivery reuses the same receipt. The rehearsal uses its own PostgreSQL tables and a fixed response. [Payment service and test instructions](server/personal-payments/README.md)
+The personal edition includes **More → Payment test → Run payment test**. The rehearsal uses your configured payments service. Two fictional sources produce one TRY 150.00 coffee expense in a dedicated local sample database. Repeating the delivery reuses the same receipt. The rehearsal uses its own PostgreSQL tables and a fixed response. [Payment service and test instructions](server/personal-payments/README.md)
 
 **Possible names.** On the personal home screen, open **Possible names** to review merchants from automatically booked transactions. Each entry shows the direction and the number of matching transactions across currencies. Choose a display name and category to update those entries together and reuse the choice for future matches. A fully reviewed list disappears from Home.
 
@@ -66,7 +90,7 @@ Open **More → Budget sync** to see whether edits are waiting or the VPS has co
 
 ## Local data and previews
 
-The working database and imported attachments are stored in private app storage. The personal edition uses its network permission for sign-in, budget backup, the optional payment test and opt-in automatic tracking. Model requests can contain payment wording, merchant aliases and bounded recent movement context. Security messages are filtered and account numbers and links are masked before queuing. The separate VPS budget archive includes saved entries, their notes and attachments. The public edition uses a local budget without an account. Manually reviewed notifications are removed from the inbox when reviewed, dismissed or excluded from tracking.
+The working database and imported attachments are stored in private app storage. The personal edition uses its network permission for sign-in, budget backup, the optional payment test and opt-in automatic tracking. Model requests can contain payment wording, merchant aliases and bounded recent movement context. The phone filters recognized security messages and masks matching account numbers and links before queuing. The separate VPS budget archive includes saved entries, their notes and attachments. The public edition uses a local budget without an account. Manually reviewed notifications are removed from the inbox when reviewed, dismissed or excluded from tracking.
 
 Open a separate preview budget from the empty home screen or **More → Sample data**. It contains 90 days of income and expenses in TRY, USD, and EUR, with sample documents, saved people and organizations, recurring plans, open and settled debts, and a simulated notification inbox. You can review notices and save or edit records in the preview. Preview edits survive rotation. They reset when you leave sample mode or the app process ends. Tap the sample label in the header or the switch in More to return to your personal budget. The real ledger and its transaction-list preferences are stored separately. The preview shows labeled ad placeholders.
 

@@ -1,6 +1,8 @@
 # Personal payment service
 
-The personal APK can submit structured signals for ledger reconciliation through the live route. The service validates the installation and owner, classifies new batches with the owner's active model connection (OpenAI GPT-6.2 Sol by default), and returns decisions for the local budget. The original coffee fixture remains available as a separate delivery exercise.
+The personal APK can submit structured signals for ledger reconciliation through the live route. The service validates the installation and owner, classifies new batches with the owner's active model connection, and returns decisions for the local budget. The original coffee fixture remains available as a separate delivery exercise.
+
+**Before enabling capture**, read [what leaves the device](../../PRIVACY.md) and [how to isolate credentials](../../SECURITY.md#keep-configuration-separate). With a configured queue, the server can receive and retain messages before a provider key is available. The worker uses the connection active when it processes a job. Changing providers can therefore affect previously accepted messages.
 
 ## Live budget decisions
 
@@ -124,7 +126,7 @@ The live HTTP and decision tests use synthetic signals and a local model stub. T
 
 Run `go test ./...` and `go vet ./...` with Go 1.25 or newer. To include the PostgreSQL integration tests, set `FINANCEPRO_TEST_DATABASE_URL` to a **dedicated, disposable** PostgreSQL 17 database ending in `_test`. Set `FINANCEPRO_TEST_RUNTIME_DATABASE_URL` to exercise a limited role in the same database. Provision runtime permissions on the test schema and its rehearsal tables. Both tests run against the configured instance. The production grants file deliberately requires the production database name.
 
-For an Android round trip, use a running test emulator with the personal debug application and its instrumentation APK installed. From the Android project root, build and install those APKs on the selected emulator, then run the harness. Replace `emulator-5554` with its actual serial. Go, Docker, Python, OpenSSL and ADB must be available on PATH.
+For an Android round trip, use a disposable test emulator with the personal debug application and its instrumentation APK installed. From the Android project root, build and install those APKs on the selected emulator, then run the harness. Replace `emulator-5554` with its actual serial. Go, Docker, Python, OpenSSL and ADB must be available on PATH.
 
 ```powershell
 .\gradlew.bat :app:assemblePersonalDebug :app:assemblePersonalDebugAndroidTest
