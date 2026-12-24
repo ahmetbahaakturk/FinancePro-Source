@@ -7,9 +7,8 @@ import android.app.job.JobService
 import android.content.ComponentName
 import android.content.Context
 import android.os.PersistableBundle
-import com.finanstakip.app.auth.AuthRejected
-import com.finanstakip.app.auth.PersonalServices
-import com.finanstakip.app.rehearsal.ServiceFailure
+import com.finanstakip.app.providers.DeviceKey
+import com.finanstakip.app.providers.ServiceFailure
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -20,7 +19,7 @@ import kotlinx.coroutines.launch
 
 internal object LiveJobs {
     fun schedule(context: Context, due: Long) {
-        if (PersonalServices.configured == null) return
+        if (!DeviceKey.configured(context)) return
         val scheduler = context.getSystemService(JobScheduler::class.java) ?: return
         val id = ((due xor (due ushr 32)).toInt() and 0x3fffffff) or 0x40000000
         if (scheduler.getPendingJob(id) != null) return
@@ -39,17 +38,15 @@ class LiveCaptureJob : JobService() {
     private val active = mutableMapOf<Int, Job>()
 
     override fun onStartJob(params: JobParameters): Boolean {
-        if (PersonalServices.configured == null) return false
+        if (!DeviceKey.configured(applicationContext)) return false
         active[params.jobId] = scope.launch {
             var retry = false
             try {
                 LiveDelivery.drain(applicationContext, params.extras.getBoolean("foreground_flush"))
             } catch (e: CancellationException) {
                 throw e
-            } catch (_: AuthRejected) {
-                LiveIntake.update(LiveState.CHECK_LOGIN)
             } catch (e: ServiceFailure) {
-                retry = e.status !in setOf(401, 403)
+                retry = e.status == 429 || e.status >= 500
                 LiveIntake.update(if (retry) LiveState.RETRY else LiveState.CHECK_LOGIN)
             } catch (_: Exception) {
                 retry = true

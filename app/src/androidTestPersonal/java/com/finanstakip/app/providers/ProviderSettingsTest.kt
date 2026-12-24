@@ -5,7 +5,6 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import com.finanstakip.app.R
-import com.finanstakip.app.rehearsal.ServiceFailure
 import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test

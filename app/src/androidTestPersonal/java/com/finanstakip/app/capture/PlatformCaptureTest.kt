@@ -28,12 +28,16 @@ class PlatformCaptureTest {
         val repo = FinanceRepository.get(context)
         val snapshot = runBlocking { repo.snapshot() }
         val scheduler = context.getSystemService(JobScheduler::class.java)
+        // Exercise intake without a usable credential. Even an early scheduler run cannot contact a provider.
+        val keyPrefs = context.getSharedPreferences("direct-provider-v1", 0)
+        check(!keyPrefs.contains("cipher"))
         val previousJobs = scheduler.allPendingJobs.map { it.id }.toSet()
         val ready = File(context.cacheDir, "platform-capture-test-ready")
         val grant = File(context.cacheDir, "platform-capture-test-grant")
         CaptureQueue(context).use { queue ->
             check(queue.nextDueAtMillis() == null) { "Dedicated emulator must start with an empty capture queue" }
             try {
+                check(keyPrefs.edit().putString("cipher", "").commit())
                 grant.writeText("listener")
                 val grantDeadline = SystemClock.elapsedRealtime() + 15_000L
                 while (!LiveIntake.permitted(context, LiveIntake.PUSH) && SystemClock.elapsedRealtime() < grantDeadline) {
@@ -64,6 +68,7 @@ class PlatformCaptureTest {
                 })
                 assertEquals(snapshot.transactions, runBlocking { repo.snapshot().transactions })
             } finally {
+                keyPrefs.edit().remove("cipher").commit()
                 ready.delete()
                 grant.delete()
                 runBlocking {

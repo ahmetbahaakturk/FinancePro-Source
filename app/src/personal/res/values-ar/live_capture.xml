@@ -1,13 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="live_capture_title">تسجيل المعاملات تلقائيًا</string>
-    <string name="live_capture_consent">تعالج جهة الذكاء الاصطناعي التي تختارها عبر خادمك الرسائل النصية الجديدة حتى إذا لم تتضمن مبلغًا، وإشعارات البنوك التي تختارها. تُستبعد رسائل الأمان المعروفة وتُحجب أرقام الحسابات.</string>
+    <string name="live_capture_consent">ترسل المصادر المفعلة الرسائل الجديدة حتى دون مبلغ أو إشعارات البنوك المحددة وأسماء التجار والمدفوعات الحديثة مباشرة إلى مزود الذكاء الاصطناعي. قد يمر محتوى خاص رغم التصفية وقد تُفرض رسوم.</string>
     <string name="live_capture_sms">المدفوعات من الرسائل النصية الجديدة</string>
     <string name="live_capture_push">المدفوعات من تطبيقات البنوك المحددة</string>
     <string name="live_capture_permission">فتح إعدادات إذن الرسائل</string>
     <string name="live_capture_waiting">دفعة تنتظر المعالجة.</string>
     <string name="live_capture_processed">آخر معالجة %1$s</string>
     <string name="live_capture_retry">في انتظار الاتصال. ستتم إعادة المحاولة تلقائيًا.</string>
-    <string name="queue_phone_only">على الهاتف: %1$d · جارٍ التحقق من الخادم</string>
-    <string name="queue_last_counts">على الهاتف: %1$d · آخر عدد على الخادم: %2$d</string>
+    <string name="queue_phone_only">قيد الانتظار · %1$d</string>
 </resources>

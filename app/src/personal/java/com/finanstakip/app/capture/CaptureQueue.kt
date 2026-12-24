@@ -119,7 +119,7 @@ internal class CaptureQueue(context: Context, name: String = "personal_capture_q
             readBatch(id)
         }
 
-    /** Invoke after the server durably accepts the messages or a legacy decision is committed. A stale or unknown ID cannot clear a newer batch. */
+    /** Invoke after all local receipts are committed. A stale or unknown ID cannot clear a newer batch. */
     fun acknowledge(batchId: String): Boolean = writableDatabase.transaction {
         val acknowledged = rawQuery("SELECT acknowledged FROM batch WHERE id=?", arrayOf(batchId))
             .use { if (it.moveToFirst()) it.getInt(0) == 1 else return@transaction false }

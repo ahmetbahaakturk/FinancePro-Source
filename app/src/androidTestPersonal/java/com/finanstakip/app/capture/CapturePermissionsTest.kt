@@ -96,7 +96,7 @@ class CapturePermissionsTest {
         try {
             compose.setContent {
                 CompositionLocalProvider(LocalContext provides context, LocalActivityResultRegistryOwner provides requests) {
-                    FinanceProTheme { LiveSettings(0, {}, {}) }
+                    FinanceProTheme { LiveSettings(0, {}, {}, hasKey = { true }) }
                 }
             }
             sms.assertIsOff().performClick()

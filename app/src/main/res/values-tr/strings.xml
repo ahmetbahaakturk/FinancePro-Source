@@ -374,4 +374,18 @@
     <string name="transaction_delete_action">Sil</string>
     <string name="transaction_deleted">İşlem silindi.</string>
     <string name="transaction_undo_failed">İşlem geri alınamadı.</string>
+    <string name="storage_title">Depolama ve yedek</string>
+    <string name="storage_local">Yalnızca bu cihazda. Yedekleme isteğe bağlı.</string>
+    <string name="storage_warning">Google Drive’da veya cihazında özel bir klasör seç. Bütçe ve ekler tek bir şifresiz dosyada otomatik güncellenir. Dosyaya erişebilen herkes içeriği okuyabilir.</string>
+    <string name="storage_create">Yedek oluştur · Google Drive veya cihaz</string>
+    <string name="storage_connected">Otomatik dosya yedekleme açık. Buluta yüklemeyi Drive’dan kontrol et.</string>
+    <string name="storage_saved">Dosya doğrulandı · %1$s</string>
+    <string name="storage_save">Şimdi yedekle</string>
+    <string name="storage_disconnect">Yedeklemeyi durdur ve dosyayı koru</string>
+    <string name="storage_restore">Dosyadan geri yükle</string>
+    <string name="storage_replace">Seçeceğin dosya bu bütçenin ve eklerinin yerini alacak. Yalnızca güvendiğin bir yedeği seç. Ardından takip izinlerini kontrol et.</string>
+    <string name="storage_failed">Dosya doğrulanamadı. Erişimi kontrol edip tekrar dene.</string>
+    <string name="storage_conflict">Dosya başka yerde değişmiş. Üzerine yazılmadı. Geri yüklemek veya yeni dosya oluşturmak için yedeklemeyi durdur.</string>
+    <string name="storage_busy">Dosya kontrol ediliyor…</string>
+    <string name="storage_restored">Cihaza geri yüklendi. Otomatik yedekleme kapalı.</string>
 </resources>

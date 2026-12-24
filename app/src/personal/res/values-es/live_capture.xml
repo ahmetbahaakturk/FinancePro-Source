@@ -1,13 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="live_capture_title">Registro automático</string>
-    <string name="live_capture_consent">El proveedor de IA seleccionado procesa a través de tu VPS los SMS nuevos, incluso sin importe, y las notificaciones de los bancos seleccionados. Se omiten los mensajes de seguridad reconocidos y se ocultan los números de cuenta.</string>
+    <string name="live_capture_consent">Las fuentes activas envían SMS nuevos incluso sin importe o avisos bancarios seleccionados, alias y pagos recientes al proveedor de IA. El filtro puede omitir datos privados. Puede haber costes.</string>
     <string name="live_capture_sms">Pagos de SMS nuevos</string>
     <string name="live_capture_push">Pagos de las apps bancarias elegidas</string>
     <string name="live_capture_permission">Abrir permisos de SMS</string>
     <string name="live_capture_waiting">Pago pendiente de procesar.</string>
     <string name="live_capture_processed">Último procesamiento %1$s</string>
     <string name="live_capture_retry">En espera de conexión. Se reintentará automáticamente.</string>
-    <string name="queue_phone_only">En el teléfono: %1$d · Consultando el servidor</string>
-    <string name="queue_last_counts">En el teléfono: %1$d · Último recuento del servidor: %2$d</string>
+    <string name="queue_phone_only">En espera · %1$d</string>
 </resources>

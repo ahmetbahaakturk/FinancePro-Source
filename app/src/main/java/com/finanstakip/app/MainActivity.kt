@@ -13,6 +13,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+        com.finanstakip.app.backup.BackupManager.resume(applicationContext)
         setContent {
             EditionAccess(this) {
                 val repository = remember { FinanceRepository.get(this) }

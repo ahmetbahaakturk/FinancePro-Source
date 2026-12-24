@@ -12,22 +12,17 @@ For incident response and data handling, review the [operator responsibilities](
 
 ## Keep configuration separate
 
-| Location | Purpose | Keep private |
-| --- | --- | --- |
-| Root [`.env.example`](.env.example) → `.env` | Android personal build | Two HTTPS base URLs and the verified owner email. The APK contains the URLs and an email digest that can be guessed by testing candidate addresses. |
-| [Auth template](server/personal-auth/.env.example) → `server/personal-auth/.env` | Auth service | Database credentials, JWT signing secret and Google OAuth configuration |
-| [Payments template](server/personal-payments/runtime.env.example) → `server/personal-payments/runtime.env` | Payments service | Restricted database login, matching Auth issuer, owner email and persistent encryption key |
-| `server/personal-payments/migration.env` | Schema changes only | Schema owner database credentials |
-| **More → App settings → AI connection** | Per-owner provider setup | Use your own provider key on a server you control. Keep it out of Android build settings. |
+Android builds require no server addresses, Google project, owner email or provider key. Legacy server examples under the server directory are independent. Keep all local environment files private.
 
-Use a separate installation and database for a different owner. Rebuilding over an existing installation can carry over its budget, queued data or sign-in state. Verify the intended hosts and owner before first sign-in. Keep the database and service ports private, restrict gateway hosts, and use HTTPS. Keep request bodies, authorization headers, OAuth callbacks and installation secrets out of logs, crash reports and proxy diagnostics.
+Only enter a dedicated restricted credential in **More → AI connection** on a trusted device. Never store it in Gradle, source, resources, logs or backups. The app encrypts it through Android Keystore. A compromised app or device can still use a stored key. Set a spending limit and revoke unused keys with the provider.
+
+A backup is an unencrypted financial document. Avoid shared folders. Verify the selected Google account and cloud upload independently. Restore only your own trusted files. Maintain separate copies in case of interrupted writes.
 
 ## Test without real data
 
-1. Use a fresh checkout and a disposable emulator. Leave the root `.env` absent and check that no Gradle property or environment variable supplies personal settings.
-2. Run the [debug builds and unit tests](README.md#run-locally). The public edition should open a local budget. The unconfigured personal edition should display **The sign-in service is not configured.** Neither test needs real SMS or a provider account.
-3. Use **More → Sample data** in public for an offline walkthrough. For a server round trip, use isolated test infrastructure and the [fictional payment exercise](server/personal-payments/README.md). Never sign in to a personal production budget for a rehearsal.
-4. Keep live provider tests disabled unless you intend to send a paid request. Use only disposable databases for integration tests. The owner backup smoke test reads and syncs the signed-in budget. Do not enable it for routine verification.
+1. Run the [debug builds and unit tests](README.md#run-locally). Both editions should open a local budget immediately.
+2. On an empty disposable emulator, create a backup in Downloads, change the theme, check the file update, stop backup, change the theme again and restore the file. Verify the theme returns and automatic backup stays off.
+3. Run BudgetBackupTest on both editions and DirectProviderTest on personal. Only pass the instrumentation argument **isolated=true** on a dedicated blank emulator. The key test writes and removes a synthetic key and clears capture state. The test adapters use synthetic responses. The real **Test and use** button can incur charges.
 
 ## Before sharing source
 
@@ -43,4 +38,4 @@ git log --all --format='%h %an <%ae> %s'
 
 The ignore check should list all five paths. The tracked-file check should be empty. These checks cannot detect secrets inside ordinary source files or earlier commits. Review history separately and scan for credentials and private identifiers. Share only reviewed tracked content. A ZIP of the working directory can include ignored files, caches, local configuration and signed builds.
 
-See [data flows and retention](PRIVACY.md) and [backup recovery](server/personal-payments/BACKUP_OPERATIONS.md).
+See [data flows and retention](PRIVACY.md).

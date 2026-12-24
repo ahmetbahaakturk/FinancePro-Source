@@ -4,6 +4,7 @@ import android.content.Context
 import android.content.ContextWrapper
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
+import com.finanstakip.app.backup.BackupArchive
 import kotlinx.coroutines.runBlocking
 import org.json.JSONArray
 import org.json.JSONObject
@@ -29,6 +30,22 @@ class BudgetBackupTest {
         val repo = FinanceRepository(this, db)
         val attachment = Attachment(newId(), "Voucher.pdf", "application/pdf")
         val file get() = File(filesDir, "attachments/${attachment.id}/${attachment.name}")
+    }
+
+    @Test fun documentRoundTripRejectsEditedManifestAndTruncation() = runBlocking {
+        val original = Device("export")
+        val file = File(area, "backup.fbp")
+        original.repo.exportBackup().use { snapshot ->
+            BackupArchive.pack(file, snapshot)
+            val bytes = file.readBytes()
+            val restored = BackupArchive.unpack(file, area)
+            assertArrayEquals(snapshot.manifest, restored.manifest)
+            file.writeBytes(bytes.dropLast(1).toByteArray())
+            assertTrue(runCatching { BackupArchive.unpack(file, area) }.isFailure)
+            bytes[12] = (bytes[12].toInt() xor 1).toByte()
+            file.writeBytes(bytes)
+            assertTrue(runCatching { BackupArchive.unpack(file, area) }.isFailure)
+        }
     }
 
     @After fun cleanup() {

@@ -114,8 +114,8 @@ fun MoreScreen(
         SettingsSectionLabel(R.string.settings_preferences)
         SettingsPanel {
             Column {
-                EditionConnectionSetting()
                 if (!state.settings.demoMode) {
+                    EditionConnectionSetting()
                     capturePermissionsLabel?.let { label ->
                         MoreLink(label, "shield-check", onOpenPermissions)
                         HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
@@ -133,7 +133,10 @@ fun MoreScreen(
                 DemoPreference(state.settings.demoMode, onDemoModeChange)
             }
         }
-        EditionAccountActions()
+        if (!state.settings.demoMode) {
+            com.finanstakip.app.backup.BackupSettings()
+            EditionAccountActions()
+        }
     }
 
     if (showLanguages) {

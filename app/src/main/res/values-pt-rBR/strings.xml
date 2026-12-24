@@ -374,4 +374,18 @@
     <string name="transaction_delete_action">Excluir</string>
     <string name="transaction_deleted">Transação excluída.</string>
     <string name="transaction_undo_failed">Não foi possível restaurar a transação.</string>
+    <string name="storage_title">Armazenamento e backup</string>
+    <string name="storage_local">Apenas neste dispositivo. Backup opcional.</string>
+    <string name="storage_warning">Escolha uma pasta privada no Google Drive ou no dispositivo. O orçamento e os anexos são atualizados automaticamente em um arquivo sem criptografia. Quem tiver acesso poderá ler.</string>
+    <string name="storage_create">Criar backup · Google Drive ou dispositivo</string>
+    <string name="storage_connected">Backup automático ativo. Confira o envio no Drive.</string>
+    <string name="storage_saved">Arquivo verificado · %1$s</string>
+    <string name="storage_save">Fazer backup agora</string>
+    <string name="storage_disconnect">Parar backup e manter arquivo</string>
+    <string name="storage_restore">Restaurar do arquivo</string>
+    <string name="storage_replace">O arquivo substituirá o orçamento e os anexos. Use apenas backups confiáveis. Confira as permissões depois.</string>
+    <string name="storage_failed">Falha ao verificar arquivo. Confira o acesso e tente novamente.</string>
+    <string name="storage_conflict">Arquivo alterado. Não foi sobrescrito. Pare o backup para restaurar ou criar outro.</string>
+    <string name="storage_busy">Verificando arquivo…</string>
+    <string name="storage_restored">Restaurado no dispositivo. Backup automático desativado.</string>
 </resources>

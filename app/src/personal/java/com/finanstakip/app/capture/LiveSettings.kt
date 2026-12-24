@@ -39,7 +39,10 @@ private fun access(context: Context, source: String) =
     SourceAccess(LiveIntake.permitted(context, source), LiveIntake.selected(context, source))
 
 @Composable
-internal fun LiveSettings(bankCount: Int, onBanks: () -> Unit, onBack: () -> Unit) {
+internal fun LiveSettings(
+    bankCount: Int, onBanks: () -> Unit, onBack: () -> Unit,
+    hasKey: (Context) -> Boolean = com.finanstakip.app.providers.DeviceKey::configured,
+) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val resumed = rememberResumeCount()
@@ -77,6 +80,10 @@ internal fun LiveSettings(bankCount: Int, onBanks: () -> Unit, onBack: () -> Uni
     fun toggle(source: String, active: Boolean) {
         if (saving) return
         error = null
+        if (active && !hasKey(context)) {
+            error = R.string.ai_connect_session
+            return
+        }
         if (active) enable(source) else select(source, false)
     }
     LaunchedEffect(resumed) { refresh() }
@@ -106,10 +113,7 @@ internal fun LiveSettings(bankCount: Int, onBanks: () -> Unit, onBack: () -> Uni
 @Composable
 internal fun MessageQueueSummary() {
     val counts by MessageInbox.counts.collectAsState()
-    val server = counts.server
-    val text = if (server == null) stringResource(R.string.queue_phone_only, counts.phone)
-        else stringResource(R.string.queue_last_counts, counts.phone, server)
-    Text(text, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(vertical = 4.dp))
+    Text(stringResource(R.string.queue_phone_only, counts), style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(vertical = 4.dp))
 }
 
 @Composable
@@ -117,7 +121,7 @@ private fun DeliveryStatus() {
     val status by LiveIntake.state.collectAsState()
     val label = when (status) {
         LiveState.WAITING -> R.string.live_capture_waiting
-        LiveState.CHECK_LOGIN -> R.string.sample_payment_signin
+        LiveState.CHECK_LOGIN -> R.string.ai_connect_access
         LiveState.RETRY -> R.string.live_capture_retry
         else -> null
     }

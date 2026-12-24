@@ -374,4 +374,18 @@
     <string name="transaction_delete_action">Eliminar</string>
     <string name="transaction_deleted">Movimiento eliminado.</string>
     <string name="transaction_undo_failed">No se pudo restaurar el movimiento.</string>
+    <string name="storage_title">Almacenamiento y copia</string>
+    <string name="storage_local">Solo en este dispositivo. Copia opcional.</string>
+    <string name="storage_warning">Elige una carpeta privada de Google Drive o del dispositivo. El presupuesto y los adjuntos se actualizan en un archivo sin cifrar. Quien tenga acceso puede leerlo.</string>
+    <string name="storage_create">Crear copia · Google Drive o dispositivo</string>
+    <string name="storage_connected">Copia automática activa. Comprueba la subida en Drive.</string>
+    <string name="storage_saved">Archivo verificado · %1$s</string>
+    <string name="storage_save">Crear copia ahora</string>
+    <string name="storage_disconnect">Detener copia y conservar archivo</string>
+    <string name="storage_restore">Restaurar desde archivo</string>
+    <string name="storage_replace">El archivo elegido reemplazará el presupuesto y los adjuntos. Usa solo copias de confianza. Revisa los permisos después.</string>
+    <string name="storage_failed">No se pudo verificar el archivo. Revisa el acceso y reintenta.</string>
+    <string name="storage_conflict">El archivo cambió. No se sobrescribió. Detén la copia para restaurar o crear otro.</string>
+    <string name="storage_busy">Verificando archivo…</string>
+    <string name="storage_restored">Restaurado aquí. Copia automática desactivada.</string>
 </resources>

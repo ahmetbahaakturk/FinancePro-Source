@@ -3,7 +3,7 @@ package com.finanstakip.app.core
 import android.content.Context
 import android.database.SQLException
 import android.net.Uri
-import com.finanstakip.app.onBudgetChanged
+import com.finanstakip.app.backup.BackupManager
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -93,7 +93,7 @@ class FinanceRepository private constructor(
 
     private fun budgetChanged() {
         mutableBackupChanges.value++
-        if (database?.databaseName == "finance.db") onBudgetChanged(context.applicationContext)
+        if (database?.databaseName == "finance.db") BackupManager.changed(context.applicationContext)
     }
 
     suspend fun saveTransaction(

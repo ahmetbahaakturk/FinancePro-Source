@@ -11,7 +11,7 @@
 - Her amaç için somut işleme şartını ve gerekçesini belirleyin. Özel nitelikli veri varsa madde 6’yı ayrıca değerlendirin. Yurt içi, yurt dışı ve sonraki aktarımları inceleyin. Şartları karşılanmayan veri akışını kapalı tutun.
 - Doğrudan toplamada aydınlatmayı veri elde edilirken yapın. Dolaylı toplamada Aydınlatma Tebliği madde 6’daki zamanlamayı gözetin. Mesaj gönderenler veya belgelerdeki diğer kişiler uygulamayı hiç açmayabilir. İşleme amacı değişirse yeni işlem öncesinde yeniden bilgilendirin.
 - Aydınlatmayı açık rızaya bağlamayın. Açık rıza gerekiyorsa ayrı bir süreç kurun. Uygulama izni, bir takip anahtarı veya metni okuma işlemi bu sürecin yerine geçmez. Metni depoya eklemek kullanıcıya gösterildiğini kanıtlamaz.
-- Gerçek saklama ve silme işlemlerini sınayın. Örneğin bekleyen mesajlar sunucuda kendiliğinden süre aşımına uğramaz. Uygulanmayan bir silme süresi vaat etmeyin. Tamamlanan metni ilgili kişilerle paylaşmadan önce kurulum özelinde hukukçuya inceletin.
+- Gerçek saklama, silme ve bulut sürümlerini sınayın. Uygulanmayan bir silme süresi vaat etmeyin. Tamamlanan metni kullanmadan önce kurulum özelinde hukukçuya inceletin.
 
 ---
 
@@ -33,10 +33,9 @@ Aşağıdaki tabloda [kurulum adı] kapsamında size ilişkin bilgileri hangi ka
 | --- | --- | --- |
 | Uygulamaya elle girilen kayıtlar ve seçilen dosyalar | Gelir, gider, borç, kişi ve kurum adları, notlar ve eklerle bütçe oluşturmak ve görüntülemek | [Hüküm, işleme şartı ve gerekçe] |
 | Seçilen uygulamalardan Android üzerinden otomatik alınan bildirimler | Önizleme, tarih ve varsa tutarı cihazda kullanıcının incelemesine sunmak | [Hüküm, şart ve gerekçe] |
-| Google ile giriş ve kimlik doğrulama servisi | Doğrulanmış e-posta, kullanıcı kimliği, oturum ve kurulum bilgileriyle hesaba erişimi sınırlandırmak | [Hüküm, şart ve gerekçe] |
-| Giriş sonrası otomatik sunucu eşitlemesi | Bütçe kayıtları, ayarlar, işlem eşleştirmeleri, notlar ve ekleri yedeklemek ve geri yüklemek | [Hüküm, şart ve gerekçe] |
+| Kullanıcının seçtiği yerel dosya veya Google Drive belgesi | Bütçe kayıtları, ayarlar, işlem eşleştirmeleri, notlar ve ekleri yedeklemek ve geri yüklemek | [Hüküm, şart ve gerekçe] |
 | Etkinleştirilen yeni SMS veya seçili uygulama bildirimleri | Filtrelenmiş metin, zaman, kanal, kaynak özeti, işletme eşleşmeleri ve yakın tarihli otomatik kayıtlarla ödeme tespiti ve tekrar kontrolü yapmak | [Her kaynak ve model işlemi için hüküm, şart ve gerekçe] |
-| Kullanıcının sağlayıcı bağlantısı ve sunucu işlemleri | Sağlayıcı anahtarı, model seçimi ve bağlantı durumuyla yetkili model çağrılarını gerçekleştirmek | [Hüküm, şart ve gerekçe] |
+| Cihazdaki doğrudan yapay zekâ bağlantısı | Kullanıcı anahtarı, model seçimi ve bağlantı durumuyla model çağrılarını yetkilendirmek | [Hüküm, şart ve gerekçe] |
 | [Diğer kaynak veya hizmet kayıtları] | [Gerçekte toplanan alanlar, yöntem ve somut amaç] | [Hüküm, şart ve gerekçe] |
 
 [Doğrudan sizden alınmayan verilerin kaynağını ve kapsamını belirtin. Örneğin bir kullanıcı tarafından eklenen dekontta veya SMS’te adınız geçebilir.]
@@ -45,19 +44,18 @@ Aşağıdaki tabloda [kurulum adı] kapsamında size ilişkin bilgileri hangi ka
 
 | Alıcı veya alıcı grubu | Gönderilen bilgiler ve amaç | Yer, dayanak ve varsa yurt dışı aktarım mekanizması |
 | --- | --- | --- |
-| [Kimlik sağlayıcısı ve Auth işletmecisi] | [Hesap ve oturum bilgileri, giriş doğrulaması] | [Ülke ve uygulanabilir şartlar] |
-| [Sunucu, veri tabanı ve yedek hizmetleri] | [Kurulumunuza göre bütçe, belgeler, mesaj kuyruğu ve sonuçlar, saklama ve kurtarma] | [Ülkeler, erişim yerleri ve şartlar] |
+| [Google Drive gibi seçilen depolama sağlayıcısı] | [Şifresiz bütçe belgesi ve ekler, yedekleme ve kurtarma] | [Ülkeler, erişim yerleri ve şartlar] |
 | [Model sağlayıcısı, varsa yönlendirme hizmeti ve sonraki alıcılar] | [Mesaj içeriği, zaman, kanal ve işlem bağlamı, sınıflandırma ve eşleştirme] | [Ülkeler, madde 9 kapsamında uygulanabilir mekanizma ve güvenceler] |
 | [Başka alıcı varsa] | [Veri ve amaç] | [Ülke ve dayanak] |
 
-[Etkin özellikler için gerçek akışı belirtin.] SMS takibi banka dışı mesajları da işleyebilir. Maskelemeden sonra kişileri tanımlayabilecek bilgiler kalabilir. Model çağrısına bütçe arşivi ve ekler dahil edilmez. Bu dosyalar kişisel sürümde ayrı bir yedekleme işlemiyle sunucuya aktarılabilir.
+[Etkin özellikler için gerçek akışı belirtin.] SMS takibi banka dışı mesajları da işleyebilir. Maskelemeden sonra kişileri tanımlayabilecek bilgiler kalabilir. Model çağrısına bütçe arşivi ve ekler dahil edilmez. İki sürüm de bunları ayrı seçilen bir dosyaya yazabilir.
 
 ### Saklama, silme ve otomatik işlemler
 
 - Cihaz kayıtları ve bildirim önizlemeleri için [süre veya ölçüt, başlangıç olayı ve silme yöntemi].
-- Sunucu yedekleri, kopyalar, kuyruklar, sonuçlar, erişim kayıtları ve anahtarlar için [her biri için süre veya ölçüt, silme yöntemi ve sorumlu birim].
+- Yedek dosyaları, eski sürümler, yerel kuyruklar, sonuçlar ve anahtarlar için [her biri için süre veya ölçüt, silme yöntemi ve sorumlu birim].
 - Haricî sağlayıcılardaki kopyalar için [geçerli saklama uygulaması ve başvuru kanalı].
-- Otomatik kayıtlar için [kararın etkisi, yanlış eşleşmeyi düzeltme ve insan incelemesi isteme yolu]. Takibi kapatmak sunucuya ulaşmış işleri geri çekmez.
+- Otomatik kayıtlar için [kararın etkisi, yanlış eşleşmeyi düzeltme ve insan incelemesi isteme yolu]. Takibi kapatmak sağlayıcıya gönderilmiş istekleri geri çekmez.
 
 ### Haklarınız ve başvuru
 

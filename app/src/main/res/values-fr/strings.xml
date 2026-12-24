@@ -374,4 +374,18 @@
     <string name="transaction_delete_action">Supprimer</string>
     <string name="transaction_deleted">Transaction supprimée.</string>
     <string name="transaction_undo_failed">Impossible de restaurer la transaction.</string>
+    <string name="storage_title">Stockage et sauvegarde</string>
+    <string name="storage_local">Sur cet appareil uniquement. Sauvegarde facultative.</string>
+    <string name="storage_warning">Choisissez un dossier privé sur Google Drive ou cet appareil. Le budget et les pièces jointes sont mis à jour automatiquement dans un fichier non chiffré. Toute personne ayant accès peut le lire.</string>
+    <string name="storage_create">Créer une sauvegarde · Google Drive ou appareil</string>
+    <string name="storage_connected">Sauvegarde automatique activée. Vérifiez le transfert dans Drive.</string>
+    <string name="storage_saved">Fichier vérifié · %1$s</string>
+    <string name="storage_save">Sauvegarder maintenant</string>
+    <string name="storage_disconnect">Arrêter et conserver le fichier</string>
+    <string name="storage_restore">Restaurer depuis un fichier</string>
+    <string name="storage_replace">Le fichier remplacera le budget et les pièces jointes. Choisissez une sauvegarde fiable. Vérifiez ensuite les autorisations.</string>
+    <string name="storage_failed">Vérification impossible. Vérifiez les accès et réessayez.</string>
+    <string name="storage_conflict">Fichier modifié et non écrasé. Arrêtez la sauvegarde pour restaurer ou créer un fichier.</string>
+    <string name="storage_busy">Vérification du fichier…</string>
+    <string name="storage_restored">Restauration locale terminée. Sauvegarde automatique désactivée.</string>
 </resources>

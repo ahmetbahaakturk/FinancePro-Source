@@ -374,4 +374,18 @@
     <string name="transaction_delete_action">Löschen</string>
     <string name="transaction_deleted">Buchung gelöscht.</string>
     <string name="transaction_undo_failed">Die Buchung konnte nicht wiederhergestellt werden.</string>
+    <string name="storage_title">Speicher und Sicherung</string>
+    <string name="storage_local">Nur auf diesem Gerät. Sicherung optional.</string>
+    <string name="storage_warning">Wähle einen privaten Ordner in Google Drive oder auf diesem Gerät. Budget und Anhänge werden automatisch in einer unverschlüsselten Datei aktualisiert. Jeder mit Zugriff kann sie lesen.</string>
+    <string name="storage_create">Sichern · Google Drive oder Gerät</string>
+    <string name="storage_connected">Automatische Sicherung aktiv. Upload in Drive prüfen.</string>
+    <string name="storage_saved">Datei geprüft · %1$s</string>
+    <string name="storage_save">Jetzt sichern</string>
+    <string name="storage_disconnect">Sicherung beenden und Datei behalten</string>
+    <string name="storage_restore">Aus Datei wiederherstellen</string>
+    <string name="storage_replace">Die gewählte Datei ersetzt Budget und Anhänge. Nur vertrauenswürdige Sicherungen wählen. Danach Berechtigungen prüfen.</string>
+    <string name="storage_failed">Datei nicht verifiziert. Zugriff prüfen und erneut versuchen.</string>
+    <string name="storage_conflict">Datei geändert und nicht überschrieben. Sicherung beenden, um sie wiederherzustellen oder neu anzulegen.</string>
+    <string name="storage_busy">Datei wird geprüft…</string>
+    <string name="storage_restored">Lokal wiederhergestellt. Automatische Sicherung aus.</string>
 </resources>

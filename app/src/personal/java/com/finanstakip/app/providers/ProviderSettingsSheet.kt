@@ -33,6 +33,7 @@ private enum class ConnectionPage(val title: Int) {
 internal fun ProviderSettingsSheet(
     load: suspend () -> ProviderOptions,
     activate: suspend (String, String, String, Long) -> Connection,
+    remove: (suspend () -> Unit)? = null,
     onClose: () -> Unit,
 ) {
     val scope = rememberCoroutineScope()
@@ -124,6 +125,21 @@ internal fun ProviderSettingsSheet(
                                 TextButton(onClick = { open(ConnectionPage.PROVIDERS) }) {
                                     Text(stringResource(R.string.ai_change_provider))
                                 }
+                                if (remove != null) TextButton(enabled = enabled, onClick = {
+                                    testing = true
+                                    scope.launch {
+                                        try {
+                                            remove()
+                                            onClose()
+                                        } catch (e: CancellationException) {
+                                            throw e
+                                        } catch (_: Exception) {
+                                            feedback = R.string.record_local_save_error
+                                        } finally {
+                                            testing = false
+                                        }
+                                    }
+                                }) { Text(stringResource(R.string.ai_remove)) }
                             }
                             ConnectionPage.MODELS -> {
                                 Text(activeProvider.choice.name, style = MaterialTheme.typography.labelLarge)

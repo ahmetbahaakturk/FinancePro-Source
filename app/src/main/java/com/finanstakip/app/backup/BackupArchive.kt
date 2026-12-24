@@ -12,7 +12,7 @@ import java.security.MessageDigest
 internal const val CHUNK_BYTES = 1_048_576
 internal const val MAX_ARCHIVE = 512L * CHUNK_BYTES
 internal val checksumPattern = Regex("[0-9a-f]{64}")
-private const val FORMAT = 0x46425031 // FBP1
+private const val FORMAT = 0x46425032 // FBP2
 
 internal fun ByteArray.hex(): String {
     val alphabet = "0123456789abcdef"
@@ -34,7 +34,7 @@ internal data class ArchiveParts(val manifest: ByteArray, val blobs: Map<String,
 internal object BackupArchive {
     // Attachments come first so changing a ledger entry keeps existing attachment chunks reusable.
     fun pack(file: File, snapshot: BudgetBackup) {
-        val projected = 12L + snapshot.manifest.size + snapshot.blobs.values.sumOf { 72L + it.length() }
+        val projected = 44L + snapshot.manifest.size + snapshot.blobs.values.sumOf { 72L + it.length() }
         if (projected > MAX_ARCHIVE) throw BackupSizeExceeded()
         DataOutputStream(file.outputStream().buffered()).use { out ->
             out.writeInt(FORMAT)
@@ -47,16 +47,17 @@ internal object BackupArchive {
             }
             out.writeInt(snapshot.manifest.size)
             out.write(snapshot.manifest)
+            out.write(MessageDigest.getInstance("SHA-256").digest(snapshot.manifest))
         }
         check(file.length() == projected)
     }
 
     fun unpack(file: File, directory: File): ArchiveParts = DataInputStream(file.inputStream().buffered()).use { input ->
-        require(file.length() in 12L..MAX_ARCHIVE && input.readInt() == FORMAT)
+        require(file.length() in 44L..MAX_ARCHIVE && input.readInt() == FORMAT)
         val count = input.readInt()
-        require(count >= 0 && count <= (file.length() - 12) / 72)
+        require(count >= 0 && count <= (file.length() - 44) / 72)
         val blobs = mutableMapOf<String, File>()
-        var remaining = file.length() - 12
+        var remaining = file.length() - 44
         repeat(count) {
             val name = ByteArray(64).also(input::readFully).toString(Charsets.US_ASCII)
             val size = input.readLong()
@@ -71,6 +72,8 @@ internal object BackupArchive {
         val manifestSize = input.readInt()
         require(manifestSize > 0 && manifestSize.toLong() == remaining && manifestSize <= MAX_MANIFEST)
         val manifest = ByteArray(manifestSize).also(input::readFully)
+        val expected = ByteArray(32).also(input::readFully)
+        require(expected.contentEquals(MessageDigest.getInstance("SHA-256").digest(manifest)))
         require(input.read() == -1)
         ArchiveParts(manifest, blobs)
     }

@@ -1,12 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Pessoal · Finansım Pro</string>
-    <string name="personal_auth_google">Entrar com o Google</string>
-    <string name="personal_auth_instruction">Use a Conta do Google autorizada para este orçamento.</string>
-    <string name="personal_auth_checking">Verificando sua sessão…</string>
-    <string name="personal_auth_denied">Esta Conta do Google não tem acesso ou o login expirou.</string>
-    <string name="personal_auth_unavailable">Não foi possível conectar ao serviço de login.</string>
-    <string name="personal_auth_unconfigured">O serviço de login não está configurado.</string>
     <string name="personal_auth_retry">Tentar novamente</string>
-    <string name="personal_auth_sign_out">Sair</string>
 </resources>

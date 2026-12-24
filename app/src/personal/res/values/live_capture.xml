@@ -1,13 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="live_capture_title">Automatic transaction tracking</string>
-    <string name="live_capture_consent">Your selected AI provider processes new SMS, including messages without an amount, and notifications from the banks you select via your VPS. Recognized security messages are skipped and account numbers are masked.</string>
+    <string name="live_capture_consent">Enabled sources send new SMS (even without amounts) or selected bank notifications directly to your AI provider with merchant aliases and recent matching payments. Filtering may miss private data. Costs may apply.</string>
     <string name="live_capture_sms">Payments from new SMS</string>
     <string name="live_capture_push">Payments from selected bank apps</string>
     <string name="live_capture_permission">Open SMS permission settings</string>
     <string name="live_capture_waiting">Waiting to process a payment.</string>
     <string name="live_capture_processed">Last processed %1$s</string>
     <string name="live_capture_retry">Waiting for a connection. Will retry automatically.</string>
-    <string name="queue_phone_only">On phone: %1$d · Server: checking</string>
-    <string name="queue_last_counts">On phone: %1$d · Last server count: %2$d</string>
+    <string name="queue_phone_only">Pending on device · %1$d</string>
 </resources>

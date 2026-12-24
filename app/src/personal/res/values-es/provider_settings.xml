@@ -6,7 +6,7 @@
     <string name="ai_connect_models">Modelos recomendados</string>
     <string name="ai_connect_key">Clave de API</string>
     <string name="ai_connect_reuse">Deja el campo vacío para usar la clave actual de este proveedor.</string>
-    <string name="ai_connect_info">La prueba usa un pago de ejemplo. Si funciona, tu VPS guarda la clave cifrada y envía los avisos de pago al proveedor elegido.</string>
+    <string name="ai_connect_info">Se envía un pago ficticio al proveedor. Puede tener coste. Si funciona, se cifra la clave en el dispositivo, se desactiva el seguimiento y se eliminan mensajes pendientes.</string>
     <string name="ai_connect_test">Probar y usar</string>
     <string name="ai_connect_testing">Probando la conexión…</string>
     <string name="ai_connect_success">¡Conexión correcta!</string>
@@ -14,7 +14,7 @@
     <string name="ai_connect_limit">Comprueba el saldo o el límite de solicitudes del proveedor.</string>
     <string name="ai_connect_format">El modelo no devolvió un resultado de pago válido.</string>
     <string name="ai_connect_unavailable">No se pudo conectar. Inténtalo de nuevo.</string>
-    <string name="ai_connect_session">Vuelve a iniciar sesión para configurar la conexión.</string>
+    <string name="ai_connect_session">Primero configura la clave de IA.</string>
     <string name="ai_connect_conflict">La conexión activa ha cambiado. Actualiza antes de probar.</string>
     <string name="ai_connect_retry">Actualizar</string>
     <string name="ai_saved_title">Mis conexiones</string>
@@ -24,4 +24,5 @@
     <string name="ai_price_100">≈ %1$s / 100 solicitudes</string>
     <string name="ai_price_basis">Estimación en USD para 100 solicitudes con una media de 1.600 tokens de entrada y 260 de salida por solicitud, antes de aplicar créditos.</string>
     <string name="ai_price_unknown">Precio no disponible</string>
+    <string name="ai_remove">Eliminar clave y detener seguimiento</string>
 </resources>

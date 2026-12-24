@@ -1,5 +1,7 @@
 # Personal edition sign-in
 
+> **Legacy component.** The current [Android editions](../../README.md#choose-an-edition) do not use this service. References below to APK configuration, sign-in, server sync or mobile tests describe the previous client only. No server setup is needed for Android.
+
 The personal Android edition uses a dedicated Supabase Auth instance on the VPS. An example HTTPS base is `https://finance.example.invalid/financepro-auth/v1`. Google OAuth returns to `https://finance.example.invalid/financepro-auth/v1/callback`. Auth returns the authorization code to `com.financepro.budget.personal://auth/callback`. The app verifies the exchange using its locally stored PKCE verifier.
 
 ## Server configuration

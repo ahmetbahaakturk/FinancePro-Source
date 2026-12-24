@@ -374,4 +374,18 @@
     <string name="transaction_delete_action">Delete</string>
     <string name="transaction_deleted">Transaction deleted.</string>
     <string name="transaction_undo_failed">Could not restore the transaction.</string>
+    <string name="storage_title">Storage and backup</string>
+    <string name="storage_local">Only on this device. Backup is optional.</string>
+    <string name="storage_warning">Choose a private folder in Google Drive or on this device. The app automatically updates one unencrypted file with your budget and attachments. Anyone with access can read it.</string>
+    <string name="storage_create">Create backup · Google Drive or device</string>
+    <string name="storage_connected">Automatic file backup on. Check cloud uploads in Drive.</string>
+    <string name="storage_saved">File verified · %1$s</string>
+    <string name="storage_save">Back up now</string>
+    <string name="storage_disconnect">Stop backup and keep file</string>
+    <string name="storage_restore">Restore from file</string>
+    <string name="storage_replace">The file you select will replace this budget and its attachments. Only choose a trusted backup. Review tracking permissions afterwards.</string>
+    <string name="storage_failed">Could not verify the file. Check access and try again.</string>
+    <string name="storage_conflict">File changed elsewhere. No overwrite. Stop backup to restore or create a new file.</string>
+    <string name="storage_busy">Checking file…</string>
+    <string name="storage_restored">Restored on this device. Automatic backup is off.</string>
 </resources>

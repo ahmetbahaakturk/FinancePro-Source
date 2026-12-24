@@ -374,4 +374,18 @@
     <string name="transaction_delete_action">حذف</string>
     <string name="transaction_deleted">تم حذف المعاملة.</string>
     <string name="transaction_undo_failed">تعذرت استعادة المعاملة.</string>
+    <string name="storage_title">التخزين والنسخ الاحتياطي</string>
+    <string name="storage_local">على هذا الجهاز فقط. النسخ الاحتياطي اختياري.</string>
+    <string name="storage_warning">اختر مجلدًا خاصًا في Google Drive أو على الجهاز. يتم تحديث الميزانية والمرفقات تلقائيًا في ملف غير مشفر يمكن لأي شخص لديه حق الوصول قراءته.</string>
+    <string name="storage_create">إنشاء نسخة · Google Drive أو الجهاز</string>
+    <string name="storage_connected">النسخ التلقائي مفعّل. تحقق من الرفع في Drive.</string>
+    <string name="storage_saved">تم التحقق من الملف · %1$s</string>
+    <string name="storage_save">نسخ الآن</string>
+    <string name="storage_disconnect">إيقاف النسخ والاحتفاظ بالملف</string>
+    <string name="storage_restore">استعادة من ملف</string>
+    <string name="storage_replace">سيحل الملف محل الميزانية والمرفقات. اختر نسخة موثوقة فقط وراجع الأذونات بعدها.</string>
+    <string name="storage_failed">تعذر التحقق من الملف. تحقق من الوصول وحاول مجددًا.</string>
+    <string name="storage_conflict">تغير الملف ولم يُستبدل. أوقف النسخ لاستعادته أو إنشاء ملف جديد.</string>
+    <string name="storage_busy">جارٍ فحص الملف…</string>
+    <string name="storage_restored">تمت الاستعادة على الجهاز. النسخ التلقائي متوقف.</string>
 </resources>

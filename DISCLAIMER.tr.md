@@ -11,8 +11,8 @@ Bir SMS ve bir bildirim aynı alışverişi anlatabilir. Model bunları iki gide
 ## Veri kaybı ve mahremiyet
 
 - Maskeleme bazı kişisel bilgileri ve doğrulama kodlarını kaçırabilir. İçerik gönderildikten sonra takibi kapatmak önceki aktarımı geri almaz.
-- Sunucuda şifreli saklanan veriler işlenirken sunucu tarafından okunabilir. Sunucuyu ve anahtarlarını kontrol eden bir kişi bu verilere erişebilir.
-- Cihaz arızası, eşitleme hatası, yanlış kopyayı seçme veya şifreleme anahtarının kaybı kalıcı veri kaybına yol açabilir. Telefonu sıfırlamadan önce son başarılı eşitlemeyi kontrol edin. Sunucu yedeklerini ve anahtar kurtarmayı ayrı bir ortamda sınayın.
+- Yedek dosyaları şifresizdir. Erişimi olan herkes bunları okuyabilir. Klasör paylaşımını ve seçilen bulut hesabını kontrol edin.
+- Cihaz arızası, yarım kalan yazma veya yanlış kopyayı geri yükleme kalıcı kayba yol açabilir. Dosya doğrulaması buluta yüklemeyi kanıtlamaz. Ayrı kopya tutun ve cihazı sıfırlamadan önce geri yüklemeyi sınayın.
 - Sağlayıcı hizmetleri kesilebilir, fiyatlar değişebilir ve yeniden denemeler ek ücret oluşturabilir. Uygulamadaki fiyatlar tahmindir. Ödeme ve harcama limitleri için sağlayıcı hesabını kontrol edin.
 
 ## Garanti ve sorumluluğun sınırları

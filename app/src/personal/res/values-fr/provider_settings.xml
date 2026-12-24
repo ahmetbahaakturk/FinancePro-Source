@@ -6,7 +6,7 @@
     <string name="ai_connect_models">Modèles recommandés</string>
     <string name="ai_connect_key">Clé API</string>
     <string name="ai_connect_reuse">Laisser vide pour utiliser la clé actuelle de ce fournisseur.</string>
-    <string name="ai_connect_info">Le test utilise un paiement fictif. En cas de succès, votre VPS conserve la clé chiffrée et envoie les avis de paiement au fournisseur choisi.</string>
+    <string name="ai_connect_info">Un paiement fictif est envoyé au fournisseur. Des frais sont possibles. En cas de succès, la clé est chiffrée sur cet appareil, le suivi arrêté et les messages en attente supprimés.</string>
     <string name="ai_connect_test">Tester et utiliser</string>
     <string name="ai_connect_testing">Test de la connexion…</string>
     <string name="ai_connect_success">Connexion réussie !</string>
@@ -14,7 +14,7 @@
     <string name="ai_connect_limit">Vérifiez votre crédit ou la limite de requêtes du fournisseur.</string>
     <string name="ai_connect_format">Le modèle a renvoyé un résultat de paiement inutilisable.</string>
     <string name="ai_connect_unavailable">Connexion impossible. Réessayez.</string>
-    <string name="ai_connect_session">Reconnectez-vous pour configurer la connexion.</string>
+    <string name="ai_connect_session">Configurez la clé IA au préalable.</string>
     <string name="ai_connect_conflict">La connexion active a changé. Actualisez avant le test.</string>
     <string name="ai_connect_retry">Actualiser</string>
     <string name="ai_saved_title">Mes connexions</string>
@@ -24,4 +24,5 @@
     <string name="ai_price_100">≈ %1$s / 100 requêtes</string>
     <string name="ai_price_basis">Estimation en USD pour 100 requêtes de 1 600 jetons en entrée et 260 en sortie en moyenne, avant déduction des crédits.</string>
     <string name="ai_price_unknown">Tarif indisponible</string>
+    <string name="ai_remove">Supprimer la clé et arrêter le suivi</string>
 </resources>

@@ -83,7 +83,8 @@ class BankNotificationListener : NotificationListenerService() {
 
 /** Neither co-installed edition is a source of bank messages for the other. */
 internal fun isFinanceProPackage(packageName: String): Boolean =
-    packageName == "com.financepro.budget" || packageName == "com.financepro.budget.personal"
+    packageName == "com.financepro.budget" || packageName == "com.financepro.budget.personal" ||
+        packageName == "com.financepro.budget.personal.local"
 
 internal fun hasNotificationAccess(context: Context): Boolean {
     val manager = context.getSystemService(NotificationManager::class.java)

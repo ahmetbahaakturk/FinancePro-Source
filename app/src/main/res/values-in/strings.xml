@@ -374,4 +374,18 @@
     <string name="transaction_delete_action">Hapus</string>
     <string name="transaction_deleted">Transaksi dihapus.</string>
     <string name="transaction_undo_failed">Transaksi tidak dapat dipulihkan.</string>
+    <string name="storage_title">Penyimpanan dan cadangan</string>
+    <string name="storage_local">Hanya di perangkat ini. Cadangan opsional.</string>
+    <string name="storage_warning">Pilih folder pribadi di Google Drive atau perangkat ini. Anggaran dan lampiran diperbarui otomatis dalam satu file tanpa enkripsi. Siapa pun dengan akses dapat membacanya.</string>
+    <string name="storage_create">Buat cadangan · Google Drive atau perangkat</string>
+    <string name="storage_connected">Cadangan otomatis aktif. Periksa unggahan di Drive.</string>
+    <string name="storage_saved">File terverifikasi · %1$s</string>
+    <string name="storage_save">Cadangkan sekarang</string>
+    <string name="storage_disconnect">Hentikan dan simpan file</string>
+    <string name="storage_restore">Pulihkan dari file</string>
+    <string name="storage_replace">File akan menggantikan anggaran dan lampiran. Pilih cadangan tepercaya. Periksa izin setelahnya.</string>
+    <string name="storage_failed">File gagal diverifikasi. Periksa akses dan coba lagi.</string>
+    <string name="storage_conflict">File berubah dan tidak ditimpa. Hentikan cadangan untuk memulihkan atau membuat file baru.</string>
+    <string name="storage_busy">Memeriksa file…</string>
+    <string name="storage_restored">Dipulihkan di perangkat. Cadangan otomatis nonaktif.</string>
 </resources>

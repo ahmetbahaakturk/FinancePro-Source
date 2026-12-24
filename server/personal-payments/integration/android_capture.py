@@ -8,7 +8,7 @@ import time
 from pathlib import Path
 
 
-PKG = "com.financepro.budget.personal"
+PKG = "com.financepro.budget.personal.local"
 LISTENER = f"{PKG}/com.finanstakip.app.notifications.BankNotificationListener"
 RUNNER = f"{PKG}.test/androidx.test.runner.AndroidJUnitRunner"
 TEST = "com.finanstakip.app.capture.PlatformCaptureTest"

@@ -1,6 +1,6 @@
 # FinancePro development guidelines
 
-These instructions apply to the Android project in this directory. FinancePro uses Kotlin, Jetpack Compose, Material 3, and a minimum SDK of 28. The public application ID is `com.financepro.budget`. The personal edition adds the `.personal` suffix. Keep shared code in `src/main` and edition-specific code and permissions in the matching flavor source set.
+These instructions apply to the Android project in this directory. FinancePro uses Kotlin, Jetpack Compose, Material 3, and a minimum SDK of 28. The public application ID is `com.financepro.budget`. The personal edition adds the `.personal.local` suffix. Keep shared code in `src/main` and edition-specific code and permissions in the matching flavor source set.
 
 Read [CLEAN_CODE.md](CLEAN_CODE.md) for modularity, code size targets, and detailed commenting guidance.
 
@@ -36,10 +36,9 @@ Read [CLEAN_CODE.md](CLEAN_CODE.md) for modularity, code size targets, and detai
 
 ## Data and privacy
 
-- Keep the public budget and its attachments on the device. Both editions use one personal budget.
-- The Google-authenticated personal edition backs up committed budget records, settings, AI reconciliation receipts and referenced attachments to the owner's VPS. Keep backup requests separate from all model input. Exclude raw notification previews, unsent signals, credentials and device permissions. Publish a new snapshot only after all chunks validate; protect concurrent edits during restore.
-- In the public app, treat notification-derived amounts as suggestions and require confirmation before creating a transaction.
-- In the personal edition, source toggles start off. Payment-related SMS and selected bank notifications carry masked wording to the owner's Go service and the model provider selected in More. Test a new provider using fictional input before activation. Keep provider keys out of the APK, budgets, logs, and responses. Keep security messages, account identifiers, private notes and attachments outside model requests. Interpret merchant, direction, amount and category with the model. Validate the result, preserve owner edits and commit ledger entries with their receipts. Use fictional data in tests and keep message content out of logs. See [the live capture contract](server/personal-payments/README.md).
+- Both editions open one local budget without an account. Use only a user-selected Android document for optional Google Drive or local file backup. Exclude raw notification previews, unsent messages, credentials and device permissions. Check document integrity, protect concurrent edits and never relink a restore source automatically.
+- Public requires confirmation for notification suggestions. Keep it free of SMS and Internet permissions.
+- In personal, both source toggles start off. Test a user-supplied key with fictional input before activation and protect it with Android Keystore. Send only filtered payment wording and bounded matching context to the selected provider. Never send notes, local IDs or attachments. Validate replies before committing ledger entries and their receipts. Keep the legacy server code independent of the Android builds.
 - Store money as integer minor units with its ISO currency code. Use that currency's fraction digits and calculate totals separately per currency.
 - Preserve existing records when changing storage. Keep related writes consistent and handle retries without creating duplicate records.
 - Keep financial amounts, notification contents, attachments, and personal notes out of logs, analytics, and advertising requests. Use synthetic data for previews and tests.

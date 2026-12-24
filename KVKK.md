@@ -11,7 +11,7 @@ Template version 24 December 2026 · [Türkçe](KVKK.tr.md) · [Terms of use](TE
 - Establish a specific processing condition and rationale for each purpose. Assess special categories under Article 6 separately. Review domestic, international and onward transfers. Keep any flow disabled if the necessary conditions are unmet.
 - Inform people at collection when obtaining data directly. For indirect collection, follow the timing in Article 6 of the information communiqué. Senders and people named in attachments may never use the app. Inform people before processing for a changed purpose.
 - Provide information independently of consent. If explicit consent is required, obtain it separately. An Android permission, a switch or reading a notice cannot replace that process. Committing this document does not prove delivery.
-- Test retention and deletion. Pending server messages have no automatic expiry. Promise only what your deployment can deliver. Seek legal review of your completed notice before using it.
+- Check actual retention, deletion and cloud versions. Promise only what your deployment can deliver. Seek legal review before using your completed notice.
 
 ---
 
@@ -33,10 +33,9 @@ This table describes how [deployment name] obtains and uses your information and
 | --- | --- | --- |
 | Manual app entries and selected documents | Income, expenses, debts, names, notes and attachments to create and display a budget | [Provision, processing condition and rationale] |
 | Android notifications automatically received from selected apps | Preview, date and any estimated amount for review on the device | [Provision, condition and rationale] |
-| Google sign-in and authentication service | Verified email, user ID, session and installation details to restrict account access | [Provision, condition and rationale] |
-| Automatic server sync after sign-in | Budget records, settings, reconciliation receipts, notes and files for backup and restore | [Provision, condition and rationale] |
+| User-selected local or Google Drive document | Budget records, settings, reconciliation receipts, notes and files for backup and restore | [Provision, condition and rationale] |
 | Enabled incoming SMS or selected app notifications | Filtered text, time, channel, source hash, merchant rules and nearby automatic entries to identify and reconcile payments | [Provision, condition and rationale for each source and model activity] |
-| User-supplied AI connection and server operations | Provider credential, model selection and connection state to authorize model requests | [Provision, condition and rationale] |
+| Direct AI connection on the device | User key, model and connection state for authenticating model requests | [Provision, condition and rationale] |
 | [Other sources or service logs] | [Actual fields, collection method and specific purpose] | [Provision, condition and rationale] |
 
 [Explain the origin and scope of data obtained indirectly. A receipt uploaded by another person or a message they receive might contain your name.]
@@ -45,19 +44,18 @@ This table describes how [deployment name] obtains and uses your information and
 
 | Recipient or group | Data and purpose | Location, grounds and any international transfer mechanism |
 | --- | --- | --- |
-| [Identity provider and Auth operator] | [Account and session details for authentication] | [Countries and applicable conditions] |
-| [Host, database and backup providers] | [Actual records, documents, queued messages and results for storage and recovery] | [Countries, remote access locations and conditions] |
+| [Selected storage provider such as Google Drive] | [Unencrypted budget document and attachments for backup and recovery] | [Countries, remote access locations and conditions] |
 | [Model provider, routing service and onward recipients] | [Message content, time, channel and transaction context for classification and matching] | [Countries, applicable Article 9 mechanism and safeguards] |
 | [Other recipients, if any] | [Data and purpose] | [Country and grounds] |
 
-[Describe the active flows.] SMS tracking may process messages unrelated to banking. Masked text may still identify individuals. Model requests exclude the budget archive and attachments. Personal may send these files to a server as part of a separate backup operation.
+[Describe the active flows.] SMS tracking may include non-bank messages. Masked text may still identify individuals. The model does not receive the budget archive or attachments. Both editions can write those to a separately selected file.
 
 ### Retention, deletion and automated decisions
 
 - Device records and notification previews follow [period or criteria, starting event and deletion method].
-- Server snapshots, copies, queues, results, access logs and credentials follow [period or criteria, method of deletion and responsible team for each].
+- Backup files, prior versions, local queues, results and credentials follow [period or criteria, deletion method and responsible team for each].
 - Copies held by external providers follow [actual retention practices and request channel].
-- Automatic entries involve [effects, correction procedure and route to human review]. Disabling capture does not recall jobs already accepted by the server.
+- Automatic entries involve [effects, correction procedure and route to human review]. Disabling capture cannot recall requests already sent to providers.
 
 ### Your rights and how to apply
 

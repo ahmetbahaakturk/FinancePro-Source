@@ -9,13 +9,6 @@ internal val sampleEvidence = setOf("coffee-sms", "coffee-push")
 
 internal class ProtocolError : IOException("Unexpected sample payment response")
 
-internal sealed interface ModelEvaluation {
-    data object Waiting : ModelEvaluation
-    data class Completed(val passed: Long, val total: Long) : ModelEvaluation
-}
-
-internal class Installation(val id: String, val secret: String)
-
 internal data class SampleBatch(val id: String, val version: Long, val existingId: String?)
 
 internal data class SampleDecision(

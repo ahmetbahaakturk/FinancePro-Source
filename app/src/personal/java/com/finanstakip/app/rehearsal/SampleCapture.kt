@@ -5,7 +5,7 @@ import com.finanstakip.app.capture.CaptureEvent
 import com.finanstakip.app.capture.CaptureQueue
 import com.finanstakip.app.capture.EnqueueResult
 
-/** Sample envelopes use their own queue. The transport sends only the agreed fixture identifier. */
+/** Sample envelopes use their own queue. No message leaves the device. */
 internal class SampleCapture(private val context: Context, private val name: String = "personal_sample_queue.db") {
     fun claim(): String? = CaptureQueue(context, name).use { queue ->
         listOf(

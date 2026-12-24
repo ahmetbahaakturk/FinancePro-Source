@@ -5,7 +5,7 @@ import android.content.Context
 import android.content.SharedPreferences
 import android.content.pm.PackageManager
 import androidx.core.content.ContextCompat
-import com.finanstakip.app.auth.PersonalServices
+import com.finanstakip.app.providers.DeviceKey
 import com.finanstakip.app.core.FinanceRepository
 import com.finanstakip.app.notifications.hasNotificationAccess
 import kotlinx.coroutines.Dispatchers
@@ -42,7 +42,7 @@ internal object LiveIntake {
     }
 
     suspend fun enabled(context: Context, channel: String, source: String): Boolean =
-        PersonalServices.configured != null && selected(context, channel) && permitted(context, channel) &&
+        DeviceKey.configured(context) && selected(context, channel) && permitted(context, channel) &&
             (channel == SMS || channel == PUSH && source in FinanceRepository.get(context).snapshot().settings.trackedApps)
 
     suspend fun select(context: Context, channel: String, on: Boolean) = withContext(Dispatchers.IO) {
@@ -63,13 +63,12 @@ internal object LiveIntake {
         }
     }
 
-    suspend fun signOut(context: Context) = withContext(Dispatchers.IO) {
-        access.withLock {
-            check(prefs(context).edit().clear().commit())
-            CaptureQueue(context).use { it.discardWhere { true } }
-            MessageInbox.clear(context)
-            mutableState.value = LiveState.IDLE
-        }
+    // A restored budget or new provider needs fresh consent.
+    internal fun resetLocked(context: Context) {
+        check(prefs(context).edit().clear().commit())
+        CaptureQueue(context).use { it.discardWhere { true } }
+        MessageInbox.localCount(0)
+        mutableState.value = LiveState.IDLE
     }
 
     suspend fun offer(context: Context, id: String, channel: String, source: String, receivedAtMillis: Long, signals: JSONObject) =
@@ -114,9 +113,9 @@ internal object LiveIntake {
         access.withLock {
             CaptureQueue(context).use { queue ->
                 prune(context, queue)
-                MessageInbox.refreshCounts(context, queue)
-                LiveJobs.schedule(context, 0)
+                MessageInbox.localCount(queue.pendingCount())
                 if (queue.nextDueAtMillis() != null) {
+                    LiveJobs.schedule(context, 0)
                     if (state.value == LiveState.IDLE || state.value == LiveState.SAVED) update(LiveState.WAITING)
                 } else restoreIdleStatus(context)
             }

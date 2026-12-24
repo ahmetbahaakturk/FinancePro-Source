@@ -1,15 +1,11 @@
 package com.finanstakip.app.capture
 
 import android.content.Context
-import com.finanstakip.app.auth.AuthRejected
-import com.finanstakip.app.auth.OwnerSessions
-import com.finanstakip.app.auth.PersonalAuthStorage
-import com.finanstakip.app.auth.PersonalServices
 import com.finanstakip.app.core.FinanceRepository
 import com.finanstakip.app.core.LiveMoney
 import com.finanstakip.app.core.isSupported
-import com.finanstakip.app.rehearsal.ProtocolError
-import com.finanstakip.app.rehearsal.SampleApi
+import com.finanstakip.app.providers.DeviceKey
+import com.finanstakip.app.providers.DirectProvider
 import java.security.MessageDigest
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
@@ -21,16 +17,15 @@ import org.json.JSONObject
 internal object LiveDelivery {
     private val sending = Mutex()
 
-    suspend fun drain(context: Context, flush: Boolean) = withContext(Dispatchers.IO) {
+    suspend fun drain(
+        context: Context,
+        flush: Boolean,
+        provider: DirectProvider = DirectProvider(context),
+        repo: FinanceRepository = FinanceRepository.get(context),
+    ) = withContext(Dispatchers.IO) {
         sending.withLock {
-            val services = PersonalServices.configured ?: return@withLock
-            val repo = FinanceRepository.get(context)
+            if (!DeviceKey.configured(context)) return@withLock
             CaptureQueue(context).use { queue ->
-                val storage = PersonalAuthStorage(context)
-                val session = OwnerSessions.current(services.auth, storage) ?: throw AuthRejected()
-                val api = SampleApi(services.paymentsUrl, { session.accessToken },
-                    storage.paymentInstallation())
-                api.register()
                 while (true) {
                     val batch = LiveIntake.access.withLock {
                         LiveIntake.prune(context, queue)
@@ -41,21 +36,20 @@ internal object LiveDelivery {
                         break
                     }
                     for (part in batch.deliveryParts()) {
-                        val active = LiveIntake.access.withLock {
+                        if (repo.hasLiveReceipt(part.id)) continue
+                        val input = messageRequest(part, repo.snapshot())
+                        val account = LiveIntake.access.withLock {
                             LiveIntake.prune(context, queue)
-                            queue.isActive(batch.id)
-                        }
-                        if (!active) break
-                        if (part.events.first().isMessage) {
-                            api.stageMessages(part.id, messageRequest(part, repo.snapshot()))
-                            MessageInbox.schedulePoll(context)
-                            continue
-                        }
-                        val events = encodeEvents(part)
-                        val groups = api.classify(part.id, JSONObject().put("events", events).put("prior", repo.livePrior()))
+                            if (queue.isActive(batch.id) && DeviceKey.configured(context)) DeviceKey.current(context) else null
+                        } ?: return@withContext
+                        require(part.events.all { it.isMessage })
+                        val result = provider.classify(account, input)
+                        val (events, groups) = normalizeMessageReply(part, result)
                         LiveIntake.access.withLock {
                             LiveIntake.prune(context, queue)
-                            if (queue.isActive(batch.id) && !repo.applyLiveBatch(part.id, events, groups)) throw ProtocolError()
+                            if (queue.isActive(batch.id) && !repo.applyLiveBatch(part.id, events, groups)) {
+                                throw com.finanstakip.app.providers.ServiceFailure(422)
+                            }
                         }
                     }
                     LiveIntake.access.withLock {
@@ -63,11 +57,10 @@ internal object LiveDelivery {
                         if (queue.isActive(batch.id)) {
                             check(queue.acknowledge(batch.id))
                             MessageInbox.localCount(queue.pendingCount())
-                            if (batch.events.none { it.isMessage }) LiveIntake.processed(context, queue.nextDueAtMillis() != null)
+                            LiveIntake.processed(context, queue.nextDueAtMillis() != null)
                         }
                     }
                 }
-                MessageInbox.collect(context, repo, api::nextMessageResult)
             }
         }
     }

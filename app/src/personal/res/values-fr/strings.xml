@@ -1,12 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Personnel · Finansım Pro</string>
-    <string name="personal_auth_google">Se connecter avec Google</string>
-    <string name="personal_auth_instruction">Utilisez le compte Google autorisé pour ce budget.</string>
-    <string name="personal_auth_checking">Vérification de votre session…</string>
-    <string name="personal_auth_denied">Ce compte Google n’est pas autorisé ou la connexion a expiré.</string>
-    <string name="personal_auth_unavailable">Impossible de joindre le service de connexion.</string>
-    <string name="personal_auth_unconfigured">Le service de connexion n’est pas configuré.</string>
     <string name="personal_auth_retry">Réessayer</string>
-    <string name="personal_auth_sign_out">Se déconnecter</string>
 </resources>

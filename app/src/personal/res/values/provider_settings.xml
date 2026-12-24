@@ -6,7 +6,7 @@
     <string name="ai_connect_models">Recommended models</string>
     <string name="ai_connect_key">API key</string>
     <string name="ai_connect_reuse">Leave blank to use the current key for this provider.</string>
-    <string name="ai_connect_info">A sample payment tests the connection. After success, your VPS stores the key encrypted and sends payment notices to the selected provider.</string>
+    <string name="ai_connect_info">A fictional payment goes directly to this provider. Charges may apply. A successful test stores the key encrypted on this device, disables tracking and clears pending messages.</string>
     <string name="ai_connect_test">Test and use</string>
     <string name="ai_connect_testing">Testing connection…</string>
     <string name="ai_connect_success">Connection successful!</string>
@@ -14,7 +14,7 @@
     <string name="ai_connect_limit">Check your provider credits or rate limit, then retry.</string>
     <string name="ai_connect_format">The model could not return a usable payment result.</string>
     <string name="ai_connect_unavailable">Connection unavailable. Try again.</string>
-    <string name="ai_connect_session">Sign in again to configure the connection.</string>
+    <string name="ai_connect_session">Set up your AI key first.</string>
     <string name="ai_connect_conflict">The active connection changed. Reload before testing.</string>
     <string name="ai_connect_retry">Reload</string>
     <string name="ai_saved_title">My connections</string>
@@ -24,4 +24,5 @@
     <string name="ai_price_100">≈ %1$s / 100 requests</string>
     <string name="ai_price_basis">Estimated in USD for 100 requests averaging 1,600 input and 260 output tokens each, before credits.</string>
     <string name="ai_price_unknown">Price unavailable</string>
+    <string name="ai_remove">Delete key and stop tracking</string>
 </resources>

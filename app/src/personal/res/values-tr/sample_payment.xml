@@ -3,17 +3,12 @@
     <string name="sample_payment_title">Ödeme denemesi</string>
     <string name="sample_payment_intro">Bir kahve alışverişinin SMS ve banka bildirimiyle gelmesini dene. Bu deneme ayrı bir defterde yalnızca örnek veri kullanır.</string>
     <string name="sample_payment_working">Örnek ödeme kontrol ediliyor…</string>
-    <string name="sample_payment_complete">Bir kez kaydedildi. Sunucu kayıt makbuzunu aldı.</string>
+    <string name="sample_payment_complete">Bu cihazda tek kez kaydedildi.</string>
     <string name="sample_payment_pending">Teslimat bekliyor. Devam etmek için tekrar dene.</string>
     <string name="sample_payment_verify">Teslimatı tekrar doğrula</string>
     <string name="sample_payment_run">Ödeme denemesini başlat</string>
     <string name="sample_payment_manual">Bu örnek gideri elle gir</string>
     <string name="sample_payment_manual_origin">Elle girildi</string>
     <string name="sample_payment_sources">Kaynaklar · SMS ve banka bildirimi</string>
-    <string name="sample_payment_signin">İzin verilen Google hesabıyla tekrar giriş yap.</string>
-    <string name="sample_payment_conflict">Kurulum veya teslimat mevcut bir kayıtla çakışıyor. Kayıtlı cihazı kontrol et.</string>
     <string name="sample_payment_unavailable">Ödeme servisine ulaşılamadı veya beklenmeyen bir yanıt geldi. Devam etmek için tekrar dene.</string>
-    <string name="sample_model_waiting">GPT-6 Luna henüz örnek banka mesajlarıyla sınanmadı.</string>
-    <string name="sample_model_score">GPT-6 Luna · %2$d banka mesajı senaryosundan %1$d tanesi geçti.</string>
-    <string name="sample_model_unavailable">Modelin test sonucuna şu an ulaşılamıyor.</string>
 </resources>

@@ -11,8 +11,8 @@ An SMS and a notification may describe one purchase. The model may book both or 
 ## Data loss and privacy
 
 - Masking may miss personal details and verification codes. Turning off capture cannot recall a previous disclosure.
-- The server can read data during processing even when it stores that data encrypted. Anyone controlling the server and its keys may be able to access it.
-- Device failure, sync errors, selecting the wrong copy or losing an encryption key may cause permanent loss. Check the last successful sync before resetting a device. Test server backups and key recovery in isolation.
+- Backup files are unencrypted. Anyone with access can read them. Review folder sharing and the selected cloud account.
+- Device failure, interrupted writes and restoring a wrong copy may cause permanent loss. File verification cannot confirm a cloud upload. Keep separate copies and test recovery before resetting a device.
 - Providers may experience outages, change prices or charge for retries. In-app prices are estimates. Check your provider account for billing and spending limits.
 
 ## Limits of warranty and liability

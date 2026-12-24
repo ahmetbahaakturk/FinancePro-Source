@@ -24,3 +24,5 @@ internal fun EditionPossibleNamesShortcut(state: FinanceState, onOpen: () -> Uni
 
 @Composable
 internal fun EditionPossibleNames(state: FinanceState, repository: FinanceRepository, onBack: () -> Unit) = Unit
+
+internal suspend fun withRestoreGuard(context: android.content.Context, restore: suspend () -> Unit) = restore()

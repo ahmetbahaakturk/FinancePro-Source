@@ -1,12 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Pribadi · Finansım Pro</string>
-    <string name="personal_auth_google">Masuk dengan Google</string>
-    <string name="personal_auth_instruction">Gunakan Akun Google yang diizinkan untuk anggaran ini.</string>
-    <string name="personal_auth_checking">Memeriksa sesi Anda…</string>
-    <string name="personal_auth_denied">Akun Google ini tidak diizinkan atau proses masuk telah kedaluwarsa.</string>
-    <string name="personal_auth_unavailable">Tidak dapat terhubung ke layanan login.</string>
-    <string name="personal_auth_unconfigured">Layanan login belum dikonfigurasi.</string>
     <string name="personal_auth_retry">Coba lagi</string>
-    <string name="personal_auth_sign_out">Keluar</string>
 </resources>

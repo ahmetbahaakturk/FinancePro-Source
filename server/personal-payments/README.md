@@ -1,5 +1,7 @@
 # Personal payment service
 
+> **Legacy component.** The current [Android editions](../../README.md#choose-an-edition) do not use this service. References below to APK configuration, sign-in, server sync or mobile tests describe the previous client only. No server setup is needed for Android.
+
 The personal APK can submit structured signals for ledger reconciliation through the live route. The service validates the installation and owner, classifies new batches with the owner's active model connection, and returns decisions for the local budget. The original coffee fixture remains available as a separate delivery exercise.
 
 **Before enabling capture**, read [what leaves the device](../../PRIVACY.md) and [how to isolate credentials](../../SECURITY.md#keep-configuration-separate). With a configured queue, the server can receive and retain messages before a provider key is available. The worker uses the connection active when it processes a job. Changing providers can therefore affect previously accepted messages.
@@ -104,7 +106,7 @@ Install the gateway location inside your HTTPS server after replacing both occur
 | `LISTEN_ADDR` | Defaults to `:8080` inside the container. |
 | `ALLOW_LOOPBACK_TEST_AUTH` | The local test harness uses `1` to permit its HTTP loopback Auth stub. Leave unset on the VPS. |
 | `FINANCEPRO_PAYMENTS_IMAGE` | Compose image tag. Default is `financepro-personal-payments:local`. Use the same tag when running the migration. |
-| `FINANCEPRO_PERSONAL_PAYMENTS_URL` | Android build property or environment variable. See the [three Android settings](../../README.md#self-hosting-the-personal-edition). |
+| `FINANCEPRO_PERSONAL_PAYMENTS_URL` | Legacy Android setting. Current Android builds ignore it. |
 
 **Replacing a phone.** Signing out preserves the device credential. Reinstalling or clearing app storage can lose the credential and local budget. When the owner requests replacement, retire the old device's access, verify the owner and installation IDs, and check for pending sample work. The database administrator can then remove just that installation binding. Its rehearsal jobs and receipts cascade. Register the replacement phone from the signed-in app. Only the credential digest is stored on the server.
 

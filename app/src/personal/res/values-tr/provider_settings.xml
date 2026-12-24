@@ -6,7 +6,7 @@
     <string name="ai_connect_models">Önerilen modeller</string>
     <string name="ai_connect_key">API anahtarı</string>
     <string name="ai_connect_reuse">Bu sağlayıcının mevcut anahtarını kullanmak için boş bırak.</string>
-    <string name="ai_connect_info">Bağlantı örnek bir ödemeyle sınanır. Test başarılı olunca VPS’in anahtarı şifreli saklar ve ödeme mesajlarını seçtiğin sağlayıcıya gönderir.</string>
+    <string name="ai_connect_info">Test bu sağlayıcıya doğrudan hayalî bir ödeme gönderir. Ücret oluşabilir. Başarılı olursa anahtar cihazda şifreli saklanır, takip kapanır ve bekleyen mesajlar silinir.</string>
     <string name="ai_connect_test">Test et ve kullan</string>
     <string name="ai_connect_testing">Bağlantı test ediliyor…</string>
     <string name="ai_connect_success">Bağlantı başarılı!</string>
@@ -14,7 +14,7 @@
     <string name="ai_connect_limit">Sağlayıcıdaki bakiyeni veya istek sınırını kontrol edip tekrar dene.</string>
     <string name="ai_connect_format">Model, örnek ödeme için geçerli bir sonuç döndüremedi.</string>
     <string name="ai_connect_unavailable">Bağlantı kurulamadı. Tekrar dene.</string>
-    <string name="ai_connect_session">Bağlantıyı ayarlamak için yeniden giriş yap.</string>
+    <string name="ai_connect_session">Önce yapay zekâ anahtarını ekle.</string>
     <string name="ai_connect_conflict">Etkin bağlantı değişti. Testten önce ayarları yenile.</string>
     <string name="ai_connect_retry">Yenile</string>
     <string name="ai_saved_title">Bağlantılarım</string>
@@ -24,4 +24,5 @@
     <string name="ai_price_100">≈ %1$s / 100 istek</string>
     <string name="ai_price_basis">Tahmin, istek başına ortalama 1.600 girdi ve 260 çıktı tokenı üzerinden 100 istek için hesaplanır. Tutar USD cinsindendir, krediler hariçtir.</string>
     <string name="ai_price_unknown">Fiyat bilgisi yok</string>
+    <string name="ai_remove">Anahtarı sil ve takibi durdur</string>
 </resources>
