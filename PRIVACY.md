@@ -44,6 +44,8 @@ For complete removal, stop capture, check for pending work and decide which reco
 
 ## Before processing other people's data
 
+See the [operator responsibilities](TERMS.md#5-if-you-operate-a-server) and the KVKK templates in [English](KVKK.md) and [Turkish](KVKK.tr.md). Prepare a separate notice for the actual installation. Publishing this repository does not deliver a notice to a person named in a message or document.
+
 A device permission describes what Android lets the app access. It does not establish permission to process or transfer someone else's data. A single-owner budget can contain names, messages, debts and documents about other people.
 
 For a deployment subject to Türkiye’s KVKK, assess the purpose, applicable processing conditions, necessary fields, recipients, retention, security, deletion and how people can exercise their rights. Check where the host, backups, identity service, AI provider and any onward providers process data. Review any applicable international transfer requirements before sending real data. Provide deployment-specific information and contact details where required.

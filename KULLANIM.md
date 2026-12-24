@@ -1,5 +1,9 @@
 # Finansım Pro nasıl çalışır?
 
+[Kullanım koşulları](TERMS.tr.md) · [Finansal riskler ve sorumluluk](DISCLAIMER.tr.md) · [KVKK aydınlatma şablonu](KVKK.tr.md)
+
+**Kendi sunucunu kuruyorsan** [işletmeci sorumluluklarını](TERMS.tr.md#5-kendi-sunucunuzu-işletiyorsanız) incele. Aydınlatma şablonunu kendi kurulumuna göre ayrı bir kopyada tamamla. Gerçek iletişim bilgilerini ve kullanıcı verilerini bu depoya ekleme.
+
 **Bütçen yalnızca telefonda kalsın istiyorsan genel sürümü seç.** İlk deneme için **Diğer → Örnek veriler** bölümünü aç. Deneme bütçesinde işlem ekleyebilir, bir borç ödeyebilir ve grafiklerin nasıl değiştiğini görebilirsin. Örneklerden çıkınca yaptığın denemeler silinir.
 
 | Özellik | Genel sürüm | Kişisel sürüm |

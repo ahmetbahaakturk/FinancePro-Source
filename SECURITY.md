@@ -8,6 +8,8 @@ Include the affected commit, edition, Android or server version, expected behavi
 
 If a credential may have leaked, revoke or rotate it at the issuer promptly. Review access and billing activity. Removing a file from the latest commit leaves earlier revisions intact. For a suspected backup-key exposure, restrict access and plan recovery and re-encryption before changing the key. Replacing it blindly can make existing backups unreadable.
 
+For incident response and data handling, review the [operator responsibilities](TERMS.md#5-if-you-operate-a-server). A security report to a maintainer does not replace any notification the operator may be required to make.
+
 ## Keep configuration separate
 
 | Location | Purpose | Keep private |

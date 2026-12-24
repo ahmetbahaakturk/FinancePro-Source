@@ -4,6 +4,16 @@ FinancePro is an Android app for a single personal budget. It uses Kotlin, Jetpa
 
 [Türkçe kullanım rehberi](KULLANIM.md) · [Data flows and privacy](PRIVACY.md) · [Security and safe testing](SECURITY.md)
 
+## Terms, privacy and responsibility
+
+| Topic | English | Türkçe |
+| --- | --- | --- |
+| Use and responsibilities when running your own server | [Terms of use](TERMS.md) | [Kullanım koşulları](TERMS.tr.md) |
+| Financial records, AI errors, warranties and liability | [Risks and disclaimer](DISCLAIMER.md) | [Riskler ve sorumluluk](DISCLAIMER.tr.md) |
+| Deployment-specific privacy information | [KVKK notice template](KVKK.md) | [KVKK aydınlatma şablonu](KVKK.tr.md) |
+
+The templates need the actual operator’s details and processing practices. Keep completed copies outside this public repository. The developer guides describe the code. They cannot establish compliance or collect consent for an installation.
+
 ## Choose an edition
 
 | If you want to… | Start with | What to expect |
